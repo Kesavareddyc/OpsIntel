@@ -1,0 +1,108 @@
+{% macro field(label,name,placeholder='',max=128,required=true) %}
+<label>{{ label }}<input name="{{ name }}" placeholder="{{ placeholder }}" maxlength="{{ max }}" {% if required %}required{% endif %}></label>
+{% endmacro %}
+{% macro submit(label) %}<button type="submit" class="button primary" disabled>{{ label }}</button>{% endmacro %}
+{% macro service() %}
+<section class="card"><div class="card-heading"><h2>{{ icon('services') }} Register service</h2></div>
+<form data-command="services" id="register-service" class="manage-form">
+{{ field('Service key','service_key','order-service',64) }}{{ field('Display name','display_name','Order Service') }}{{ field('Description (optional)','description','',2000,false) }}
+<div class="manage-actions">{{ submit('Register service') }}</div></form></section>
+{% endmacro %}
+{% macro stream() %}
+<section class="card"><div class="card-heading"><h2>{{ icon('metrics') }} Register metric stream</h2></div>
+<p class="muted">Choose a registered service, metric definition and source. One canonical stream per service and definition; existing meaning cannot be overwritten.</p>
+<form data-command="metric-streams" id="register-stream" class="manage-form">
+<label>Service<select name="service_id" data-options="services" required><option value="">Loading…</option></select></label>
+<label>Metric definition<select name="metric_definition_id" data-options="metric-definitions" required><option value="">Loading…</option></select></label>
+<label>Source<select name="source_id" data-options="sources" required><option value="">Loading…</option></select></label>
+<label>Representation<select name="representation" required><option value="">Choose representation</option><option value="gauge">Gauge</option><option value="count_ratio">Count ratio</option><option value="sample_mean">Sample mean</option><option value="reported_point">Reported point (unweighted)</option></select></label>
+<div class="manage-actions">{{ submit('Register stream') }}</div></form></section>
+{% endmacro %}
+<div id="management" data-kind="{{ dataset.kind if dataset else '' }}" data-key="{{ dataset.dataset_key if dataset else '' }}" data-scenario="{{ management.demo.scenario }}" data-limit="{{ management.limits.payload_bytes }}">
+  <section id="management-result" class="card" hidden aria-live="polite"><h2 id="management-result-title">Operation result</h2><p id="management-result-text"></p><pre id="management-result-detail" hidden></pre><button id="management-refresh" class="button secondary" type="button">Refresh committed view</button> <button id="management-retry" class="button secondary" type="button" hidden>Retry identical import</button></section>
+  <noscript><p class="notice warning">Enable local JavaScript to use management forms. No operation has been submitted.</p></noscript>
+  {% if page == 'settings' %}
+  <section class="card"><div class="card-heading"><h2>{{ icon('database') }} Active dataset</h2><span class="badge {{ 'success' if selected else 'neutral' }}">{{ 'Selected' if selected else 'No active dataset' }}</span></div>
+  <p>{% if selected %}<strong>{{ dataset.name }}</strong> · <code>{{ dataset.dataset_key }}</code>. Selection can be changed or cleared in the header using Apply.{% else %}No active dataset. Create or select a dataset to get started.{% endif %}</p>
+  {% if selected %}<a class="text-link" href="/d/{{ dataset.id }}/dashboard">Open dashboard</a>{% endif %}
+  </section>
+  <div class="manage-pair">
+  <section class="card"><div class="card-heading"><h2>{{ icon('database') }} Create imported dataset</h2></div>
+  <p>Creates an empty dataset with the four canonical metric definitions. Select it explicitly in the header before registering or importing.</p>
+  <form id="create-dataset" data-command="datasets" class="manage-form">
+  {{ field('Dataset key','dataset_key','my-operations',64) }}{{ field('Dataset name','name','My Operations') }}
+  <div class="manage-actions">{{ submit('Create dataset') }}</div></form></section>
+  <section class="card"><div class="card-heading"><h2>{{ icon('dashboard') }} Load fresh synthetic demo</h2><span class="badge accent">Recorded demo</span></div>
+  <p>Generate and select a new isolated dataset using the deterministic operations scenario. Imported data is not changed. Analyze separately after creation.</p>
+  <form id="create-demo" data-command="demo-datasets" class="manage-form">
+  <label>Seed<input type="number" name="seed" required min="0" max="2147483647" step="1" value="{{ management.demo.default_seed }}"></label>
+  <div class="manage-actions">{{ submit('Create fresh demo & select') }}</div></form>
+  <p class="muted">Scenario: {{ management.demo.scenario }} · Version {{ management.demo.version }}</p></section>
+  </div>
+  {% if selected and dataset.kind == 'demo' %}
+  <section class="card"><div class="card-heading"><h2>{{ icon('pulse') }} Demo provenance</h2></div>
+  <p>Scenario {{ dataset.demo_scenario }} · Version {{ dataset.demo_version }} · Seed {{ dataset.demo_seed }}. Generated recorded telemetry, not live monitoring. Import and catalog registration are available only on imported datasets.</p></section>
+  <section class="card reset-card"><h2>Reset selected demo</h2><p>Deletes only this synthetic demo, including its recorded telemetry, catalog, runs and investigation history, and clears the active selection. This cannot be undone. Imported datasets are protected.</p>
+  <form id="reset-demo" data-command="demo-reset" class="manage-form">
+  <label>Type the exact demo key: <strong>{{ dataset.dataset_key }}</strong><input name="confirm_dataset_key" required maxlength="128" autocomplete="off"></label>
+  <label class="manage-check"><input type="checkbox" name="confirm" required> I understand this demo and its history will be deleted.</label>
+  <div class="manage-actions">{{ submit('Reset demo') }}</div></form></section>
+  {% endif %}
+  {% endif %}
+  {% if selected and dataset.kind == 'imported' %}
+    {% if page == 'settings' %}
+    <section class="card"><div class="card-heading"><h2>{{ icon('database') }} Register source</h2></div>
+    <form id="register-source" data-command="sources" class="manage-form">{{ field('Source key','source_key','local-import',64) }}{{ field('Source name','name','Local Import') }}<div class="manage-actions">{{ submit('Register source') }}</div></form>
+    <div id="sources-list" class="manage-list" aria-live="polite">Loading registered sources…</div></section>
+    {{ service() }}
+    <section class="card"><div class="card-heading"><h2>{{ icon('metrics') }} Register metric definition</h2></div>
+    <p class="muted">Canonical profiles are fixed. Custom definitions retain their units and meaning; noncanonical metrics have no invented detector profile.</p>
+    <form id="register-definition" data-command="metric-definitions" class="manage-form">
+    {{ field('Metric key','metric_key','queue_depth',64) }}{{ field('Display name','display_name','Queue depth') }}{{ field('Unit','unit','count',32) }}
+    <label>Semantic kind<select name="semantic_kind" required><option value="gauge">Gauge</option><option value="mean_duration">Mean duration (ms)</option><option value="count_ratio">Count ratio (percent)</option></select></label>{{ field('Description (optional)','description','',2000,false) }}
+    <div class="manage-actions">{{ submit('Register definition') }}</div></form>
+    <div id="definitions-list" class="manage-list" aria-live="polite">Loading metric definitions…</div></section>
+    {% elif page == 'services' %}{{ service() }}<p class="muted"><a href="/settings">Manage sources, definitions and imports in Settings</a>.</p>{% endif %}
+    {% if page in ('settings','metrics') %}{{ stream() }}<section class="card"><h2>Registered metric streams</h2><div id="streams-list" class="manage-list" aria-live="polite">Loading streams…</div></section>{% endif %}
+    {% if page == 'settings' %}
+    <section class="card"><div class="card-heading"><h2>{{ icon('logs') }} Import recorded telemetry</h2></div>
+    <p>Register the source, services and metric streams first. Import is atomic; duplicate facts are counted, not overwritten. JSON accepts metrics, logs, deployments and operational events; CSV accepts metrics only.</p>
+    <p class="muted">UTF-8 without BOM · 1 MiB maximum payload · 5,000 records · UTC timestamps with offsets. Counts must be exact; use decimal strings for JSON count fields. No file paths, archives or arbitrary log formats.</p>
+    <form id="import-form" class="manage-form">
+      <label>Input format<select id="import-format" name="format"><option value="json-paste">Paste typed JSON</option><option value="json-file">JSON file</option><option value="csv">CSV metrics file</option></select></label>
+      <label id="csv-source-label" hidden>Registered source<select id="csv-source" data-options="sources" data-key-value="true" name="source_key"><option value="">Loading…</option></select></label>
+      <label id="csv-key-label" hidden>CSV batch key<input id="csv-key" name="batch_key" readonly></label>
+      <label class="manage-wide" id="paste-label">JSON envelope<textarea id="import-json" rows="9" spellcheck="false" placeholder="Paste exact JSON here"></textarea></label>
+      <label class="manage-wide" id="file-label" hidden>Choose local file<input type="file" id="import-file"></label>
+      <div class="manage-actions manage-wide"><button type="submit" class="button secondary" name="intent" value="only" disabled>Import only</button><button type="submit" class="button primary" name="intent" value="analyze" disabled>Import &amp; analyze</button></div>
+    </form>
+    <details class="manage-help"><summary>Exact JSON and CSV templates</summary>
+    <p>Replace example service/source keys with registered keys and choose a fresh batch key for new data. JSON must include all envelope keys. For a committed rejection, correct the input using a new batch key. Unknown transport outcome: retry the identical request or refresh history and reselect the same file. The CSV key is retained in this tab until a confirmed outcome; file contents are not stored by the browser. Do not create a new key for the same request.</p>
+    <h3>JSON envelope (all four event kinds)</h3><pre id="json-template">{
+  "schema_version": 1,
+  "dataset_id": "{{ dataset.id }}",
+  "source_key": "local-import",
+  "batch_key": "batch-001",
+  "records": [
+    {"service_key":"order-service","external_event_key":"cpu-001","kind":"metric","event_at":"2026-01-15T12:00:00Z","data":{"metric_key":"cpu_usage","representation":"gauge","scalar_value":95}},
+    {"service_key":"order-service","external_event_key":"log-001","kind":"log","event_at":"2026-01-15T12:00:01Z","data":{"level":"error","message":"Connection acquisition timed out","error_code":"POOL_TIMEOUT"}},
+    {"service_key":"order-service","external_event_key":"deploy-001","kind":"deployment","event_at":"2026-01-15T11:59:00Z","data":{"version":"v2.8.0","deployment_status":"succeeded"}},
+    {"service_key":"order-service","external_event_key":"change-001","kind":"operational","event_at":"2026-01-15T11:59:30Z","data":{"event_type":"config_change","summary":"Configuration updated"}}
+  ]
+}</pre><button type="button" id="use-json-template" class="button secondary">Use JSON template</button>
+    <h3>CSV (exact ordered header)</h3><pre id="csv-template">service_key,metric_key,representation,event_at,window_start,scalar_value,numerator_count,denominator_count,total_value,sample_count,external_event_key
+order-service,cpu_usage,gauge,2026-01-15T12:00:00Z,,95,,,,,cpu-001
+order-service,error_rate,count_ratio,2026-01-15T12:00:00Z,2026-01-15T11:59:00Z,,35,100,,,errors-001
+order-service,response_time,sample_mean,2026-01-15T12:00:00Z,2026-01-15T11:59:00Z,,,,450000,100,latency-001</pre><button type="button" id="copy-csv-template" class="button secondary">Copy CSV template</button>
+    <p>Gauge uses scalar value; count ratio uses numerator and denominator, sample mean uses total and count, both with window start. Reported point is unweighted. Blank CSV external key derives a stable scoped event key; blank unused cells are null. Typed JSON sends original bytes without numeric reserialization.</p></details>
+    </section>
+    {% endif %}
+  {% endif %}
+  {% if page == 'settings' and selected %}
+  <section class="card"><div class="card-heading"><h2>{{ icon('logs') }} Import history</h2></div><div id="batches-list" class="manage-list" aria-live="polite">Loading persisted batches…</div></section>
+  <section class="card"><div class="card-heading"><h2>{{ icon('pulse') }} Analysis runs</h2></div><p>Use Analyze in the header to explicitly run or retry analysis for the current input revision. A failed run does not undo an accepted import. Refresh restores authoritative status.</p><div id="runs-list" class="manage-list" aria-live="polite">Loading persisted runs…</div></section>
+  {% endif %}
+  {% if page == 'settings' %}
+  <section class="card"><div class="card-heading"><h2>{{ icon('settings') }} Local workspace</h2><span class="badge neutral">Local only</span></div><dl class="manage-facts"><div><dt>Mode</dt><dd>{{ management.mode|replace('_',' ') }}</dd></div><div><dt>Strategy version</dt><dd>{{ management.strategy_version }}</dd></div><div><dt>Request body limit</dt><dd>{{ management.limits.body_bytes }} bytes</dd></div><div><dt>Import limit</dt><dd>{{ management.limits.payload_bytes }} bytes / {{ management.limits.records }} records</dd></div><div><dt>Analysis limits</dt><dd>{{ management.limits.analysis_service_events }} per service / {{ management.limits.analysis_dataset_events }} per dataset</dd></div><div><dt>Chart limit</dt><dd>{{ management.limits.series_points }} points per stream</dd></div></dl></section>
+  {% endif %}
+</div>

@@ -1,0 +1,4 @@
+service_key,metric_key,representation,event_at,window_start,scalar_value,numerator_count,denominator_count,total_value,sample_count,external_event_key
+order-service,cpu_usage,gauge,2026-01-15T12:01:00Z,,95,,,,,cpu-002
+order-service,error_rate,count_ratio,2026-01-15T12:01:00Z,2026-01-15T12:00:00Z,,35,100,,,errors-001
+order-service,response_time,sample_mean,2026-01-15T12:01:00Z,2026-01-15T12:00:00Z,,,,450000,100,latency-001

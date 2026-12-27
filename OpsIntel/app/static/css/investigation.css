@@ -1,0 +1,65 @@
+/* G5.3: investigation views extend the accepted shared visual system. */
+.investigation{min-width:0}
+.investigation .card{padding:14px}
+.investigation .card-heading{align-items:flex-start;margin-bottom:12px;flex-wrap:wrap}
+.inv-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}
+.inv-filters label,.inv-command label{font-size:12px;font-weight:650;display:flex;flex-direction:column;gap:5px;min-width:0}
+.inv-filters input,.inv-filters select,.inv-command select,.inv-command textarea{font:inherit;font-size:14px;color:var(--ink,#17213a);border:1px solid #bac5db;background:white;border-radius:6px;min-height:36px;padding:7px 9px;width:100%;min-width:0}
+.inv-filter-actions,.inv-inline{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.inv-pagination{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding-top:12px}
+.inv-table-scroll{width:100%;min-width:0;max-width:100%;overflow-x:auto}
+.inv-table{width:100%;border-collapse:collapse;font-size:13px;min-width:640px;text-align:left}
+.inv-table th{font-size:12px;color:#42516c;background:#f2f4f9;padding:9px;text-align:left;white-space:nowrap}
+.inv-table td{padding:10px 9px;border-bottom:1px solid #e1e6ef;vertical-align:top;overflow-wrap:anywhere}
+.inv-table td:first-child{min-width:135px}.inv-table td p{margin:5px 0}
+.inv-table td .badge{margin-bottom:4px;white-space:nowrap;overflow-wrap:normal}
+.inv-table td time{white-space:nowrap;overflow-wrap:normal;font-variant-numeric:tabular-nums}
+.inv-incidents-table td:first-child{min-width:220px}
+.inv-incidents-table td:nth-child(2){min-width:105px}
+.inv-incidents-table td:nth-child(3),.inv-incidents-table td:nth-child(4){min-width:84px}
+.inv-incidents-table td:last-child a{white-space:nowrap;overflow-wrap:normal}
+.inv-events-table td:nth-child(2){min-width:130px}
+.inv-events-table td:nth-child(3){min-width:190px}
+.inv-correlated-table td:nth-child(4){min-width:270px}
+.inv-correlated-table td:nth-child(4) a{white-space:nowrap;overflow-wrap:normal}
+.inv-revisions-table td:first-child a{white-space:nowrap;overflow-wrap:normal}
+.inv-empty{padding:24px 12px;text-align:center;background:#fafbfe;border:1px dashed var(--line);border-radius:7px;color:var(--muted)}
+.inv-breadcrumb{margin-bottom:12px}
+.inv-incident-card{background:#fff9fa;border-color:#f2c6cf}
+.inv-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px 0}
+.inv-facts>div{min-width:0}
+.inv-columns{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px;align-items:start}
+.inv-recommendations{background:#f1fbf7;border-color:#bce6d6}
+.inv-item{padding:10px 0;border-top:1px solid #dbe1eb;scroll-margin-top:90px}
+.inv-item:target{background:#eeedff}
+.inv-item p{margin:5px 0}
+.inv-disclosure{margin:8px 0;font-size:13px}
+.inv-disclosure summary{cursor:pointer;color:#3731bf;font-weight:650}
+.inv-disclosure ul{padding-left:20px}
+.inv-disclosure li{margin:5px 0}
+.inv-record{display:grid;grid-template-columns:minmax(90px,1fr) minmax(0,3fr);gap:8px;margin:12px 0}
+.inv-record dt{color:var(--muted);font-weight:600}.inv-record dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.inv-command{display:grid;gap:10px;padding:12px;background:#f5f6fc;border:1px solid var(--line);border-radius:8px}
+.inv-command button{justify-self:start;white-space:normal}
+.inv-command label.inv-check{flex-direction:row;align-items:flex-start}.inv-command label[hidden]{display:none}
+.inv-command textarea{resize:vertical}
+.inv-timeline{padding:0;list-style:none;margin:8px 0}
+.inv-timeline li{display:grid;grid-template-columns:minmax(0,195px) minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid #e1e6ef}
+.inv-timeline li>div:nth-child(2){border-left:2px solid #c9c2fa;padding-left:12px}
+.inv-timeline p{margin:4px 0}
+.investigation h3{font-size:15px;margin:16px 0 8px}
+.investigation section[id]{scroll-margin-top:85px}
+@media(max-width:1100px){.inv-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.inv-columns{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.inv-facts,.inv-timeline li{grid-template-columns:minmax(0,1fr)}.inv-record{grid-template-columns:minmax(0,1fr)}.inv-record dd{margin-bottom:5px}.inv-timeline li{gap:4px}.investigation .card{padding:12px}}
+
+/* G53-B01/B02: use intrinsic column widths with local table scrolling;
+   compact the mobile filters without hiding, shortening or duplicating any field. */
+@media(max-width:760px){
+  .investigation .inv-filter-card{padding:10px}
+  .inv-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .inv-filters label{gap:3px}
+  .inv-filters input,.inv-filters select{min-height:36px;height:36px;padding:6px 8px}
+  .inv-filters .inv-wide-field,.inv-filters-incidents .inv-service-field,.inv-filter-actions{grid-column:1/-1}
+  .inv-filter-actions{gap:8px}
+}
+@media(max-width:340px){.inv-filters{grid-template-columns:minmax(0,1fr)}}

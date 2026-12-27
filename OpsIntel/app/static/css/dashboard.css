@@ -1,0 +1,179 @@
+/* G5.2 operations dashboard. Uses the approved G5.1 shell tokens. */
+.dashboard-scope{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:0 0 12px}
+.service-filter,.scope-status{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.service-filter label{font-size:13px;font-weight:650;color:var(--muted)}
+.service-filter select{min-width:130px;max-width:240px;padding:6px 8px;border:1px solid #bac5db;border-radius:6px;background:#fff;color:var(--text)}
+.service-filter .button{min-height:31px;padding:5px 10px}
+.dashboard-kpis .kpi{min-height:104px}
+.kpi-body{min-width:0}
+.kpi-value{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.kpi-unit{font-size:.72em;white-space:nowrap}
+.kpi .delta{font-weight:700}
+.kpi .delta span{font-weight:500;color:var(--muted)}
+.kpi .delta-up{color:var(--danger)}
+.kpi .delta-down{color:var(--success)}
+.kpi .delta-flat{color:var(--muted)}
+.kpi .partial{color:var(--warning);font-weight:650}
+.investigation-grid,.dashboard-middle,.dashboard-bottom{display:grid;gap:14px;align-items:stretch;margin-bottom:14px}
+.investigation-grid{grid-template-columns:minmax(0,2.12fr) minmax(0,1fr)}
+.dashboard-middle{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.dashboard-bottom{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr)}
+.investigation-grid>.card,.dashboard-middle>.card,.dashboard-bottom>.card{margin:0}
+.focal-panel{padding:13px 15px;background:#fff7f9;border-color:#efccd5}
+.focal-panel.high{background:#fff7ee;border-color:#efd2b3}
+.focal-panel.warning{background:#fffbf1;border-color:#eadbb8}
+.focal-panel.neutral{background:#f6f7fb;border-color:var(--line)}
+.focal-heading{display:flex;align-items:flex-start;gap:12px}
+.focal-icon{color:var(--danger);padding-top:2px;flex:none}
+.focal-title{flex:1;min-width:0}
+.focal-title h2{font-size:19px;line-height:1.3}
+.focal-title a:hover,.key-evidence a:hover,.timeline a:hover,.incident-table a:hover,.health-list a:hover{text-decoration:underline}
+.focal-title p{font-size:13px;margin:3px 0}
+.badge.high{background:#ffdfce;color:#a54b13}
+.focal-meta{display:flex;flex-wrap:wrap;gap:5px 16px;font-size:11px;color:var(--muted);margin:5px 0}
+.focal-meta time{display:inline;font-size:11px}
+.focal-summary{font-size:13px;margin:6px 0 8px}
+.focal-subgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.investigation-card{min-width:0;padding:12px;background:#ffffffd9;border:1px solid #e5dce5;border-radius:7px}
+.investigation-card h3{font-size:15px;margin:0 0 7px;display:flex;align-items:center;gap:7px}
+.investigation-card h3 svg{color:var(--accent);flex:none}
+.investigation-card p{font-size:13px;margin:6px 0;line-height:1.45}
+.hypothesis{font-weight:650}
+.key-evidence{margin:0 0 6px;padding:0 0 0 16px;font-size:12px;line-height:1.4}
+.key-evidence li{margin:5px 0}
+.key-evidence li::marker{color:var(--accent)}
+.key-evidence a{font-weight:650;color:#262643}
+.key-evidence li span{display:block;color:var(--muted)}
+.review-label{font-size:12px;color:var(--warning);background:var(--warning-soft);border-radius:5px;padding:6px 8px;margin:6px 0}
+.recommendations{background:#f3fdf8;border-color:#c4e7d8;padding:13px 15px;display:flex;flex-direction:column;align-items:stretch}
+.recommendations h2{background:#e3f8ef;color:#075e42;display:flex;align-items:center;gap:8px;padding:8px;border-radius:6px}
+.action-list{list-style:none;padding:0;margin:8px 0 2px}
+.action-list li{display:flex;gap:9px;align-items:flex-start;margin:9px 0;font-size:13px;line-height:1.4}
+.action-number{width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:#d0f3e4;color:#086343;font-weight:750;flex:none}
+.action-list p{margin:3px 0;font-size:13px;line-height:1.4}
+.action-list details{font-size:12px;color:#335d50}
+.action-list summary,.dashboard-context summary{cursor:pointer;font-weight:650}
+.advisory{font-size:12px;color:#345c50;margin-top:auto}
+.focal-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.start-button{background:#07854c;color:white;border-color:#07854c}
+.start-button:hover:not(:disabled){background:#066d40}
+.panel-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:10px}
+.panel-heading h2{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.panel-heading h2 svg{color:var(--accent);flex:none}
+.panel-heading h2 span{font-size:13px;font-weight:600;color:var(--muted)}
+.panel-heading .text-link{flex-shrink:0}
+.metric-panel,.timeline-panel,.active-panel,.health-panel{padding:13px 15px}
+.chart-frame{position:relative;height:220px;min-width:0}
+.chart-note{font-size:11px;line-height:1.4;margin:6px 0 0}
+.chart-empty{display:grid;place-items:center;text-align:center;min-height:118px;color:var(--muted);font-size:13px;padding:18px;border:1px dashed var(--line);border-radius:7px}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{display:grid;grid-template-columns:68px 14px minmax(0,1fr);gap:7px;position:relative;padding:0 0 10px;align-items:start}
+.timeline li:not(:last-child)::before{content:"";position:absolute;top:14px;bottom:0;left:81px;width:2px;background:#dcd5fb}
+.timeline time{font-size:12px;padding-top:1px;color:#414d65}
+.timeline time span{display:block;font-size:10px;color:var(--muted)}
+.timeline-dot{width:10px;height:10px;border-radius:50%;margin:4px 0 0 2px;background:#7555df;z-index:1}
+.timeline a{display:flex;gap:8px;align-items:flex-start;font-size:13px}
+.event-icon{color:var(--accent);flex:none}
+.timeline p{margin:2px 0 0 26px;font-size:12px;color:var(--muted)}
+.table-scroll{overflow-x:auto;max-width:100%}
+.incident-table{width:100%;border-collapse:collapse;font-size:12px;text-align:left}
+.incident-table th{font-size:11px;text-transform:none;color:#45516a;font-weight:700;background:#f5f7fb;padding:7px 8px;white-space:nowrap}
+.incident-table td{padding:8px;border-bottom:1px solid #e6e9f0;vertical-align:top}
+.incident-table td:first-child a{font-weight:700;color:#4540c5}
+.incident-table time{font-size:11px}
+.incident-table .badge{white-space:nowrap;font-size:11px}
+.row-note{display:block;font-size:11px;color:var(--muted);margin-top:3px;line-height:1.3}
+.health-list{padding:0;margin:0;list-style:none}
+.health-list li{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #e6e9f0;padding:7px 0;font-size:13px;font-weight:600}
+.health-list li>div:last-child{text-align:right}
+.dashboard-empty{display:flex;align-items:center;gap:14px;padding:16px}
+.dashboard-empty>div:nth-child(2){flex:1;min-width:0}
+.dashboard-empty p{font-size:13px;color:var(--muted);margin:4px 0}
+.dashboard-context{font-size:12px;padding:10px 14px}
+.dashboard-context[open] .context-grid{margin-top:12px}
+.dashboard-context p{font-size:12px}
+@media(max-width:1280px){.dashboard-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.investigation-grid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.focal-subgrid{grid-template-columns:1fr}.dashboard-bottom{grid-template-columns:1fr}}
+@media(max-width:980px){.investigation-grid,.dashboard-middle{grid-template-columns:1fr}.focal-subgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.dashboard-kpis,.focal-subgrid{grid-template-columns:1fr}.dashboard-empty{flex-wrap:wrap}.panel-heading{flex-wrap:wrap}.scope-status{gap:4px}.focal-heading{flex-wrap:wrap}.focal-title h2{font-size:17px}.chart-frame{height:250px}.service-filter select{max-width:185px}.incident-table{min-width:620px}}
+
+.hypothesis-details,.key-evidence details{font-size:12px;color:var(--muted)}
+.hypothesis-details summary,.key-evidence summary{cursor:pointer;font-weight:600;margin:3px 0}
+
+.chart-changes{display:flex;flex-wrap:wrap;gap:5px 10px;margin:6px 0 0;font-size:11px}.chart-changes a{color:#4238bf;font-weight:600}.chart-changes a:hover{text-decoration:underline}
+
+.chart-access{margin-top:5px;font-size:12px;color:var(--muted)}.chart-access summary{cursor:pointer;font-weight:600}
+
+/* G52-B01–B04: contained responsive tracks, reference-oriented density.
+   Never hide document overflow: tables alone may scroll within their cards. */
+.workspace:has(.dashboard-scope) .page-heading{margin-bottom:8px}
+.dashboard-scope{margin-bottom:9px;gap:6px 12px}
+.service-filter,.scope-status{max-width:100%;min-width:0}
+.service-filter select{min-width:0;max-width:min(240px,100%)}
+.dashboard-kpis{gap:12px;margin-bottom:12px}
+.dashboard-kpis .kpi{min-height:92px;padding:10px 12px;gap:12px}
+.dashboard-kpis .state-icon{width:49px;height:49px}
+.dashboard-kpis .kpi-value{margin-top:3px}
+.dashboard-kpis .kpi p{line-height:1.35}
+.investigation-grid,.dashboard-middle,.dashboard-bottom{gap:12px;margin-bottom:12px}
+.focal-panel,.recommendations,.metric-panel,.timeline-panel,.active-panel,.health-panel{padding:12px;min-width:0}
+.focal-title h2{font-size:18px}
+.focal-title p{font-size:13px;margin:2px 0}
+.focal-meta{margin:3px 0;gap:4px 12px}
+.exact-times{min-width:0}
+.exact-times summary{cursor:pointer;font-weight:600}
+.exact-times p{margin:3px 0}
+.focal-summary{margin:4px 0 7px;line-height:1.4}
+.focal-subgrid{gap:8px;align-items:start}
+.investigation-card{padding:10px}
+.investigation-card h3{margin-bottom:5px}
+.investigation-card p{margin:5px 0}
+.key-evidence{margin-bottom:5px}
+.key-evidence li{margin:4px 0;line-height:1.4}
+.key-evidence details{display:inline}
+.key-evidence details:not([open]) summary{display:inline-block;margin:0 0 0 5px;font-size:11px;color:var(--muted)}
+.key-evidence details:not([open]) summary::before{content:"▸ ";color:var(--accent)}
+.key-evidence details[open]{display:block}
+.recommendations h2{padding:7px 8px}
+.action-list{margin:7px 0 2px}
+.action-list li{gap:8px;margin:6px 0;align-items:start}
+.action-number{width:24px;height:24px}
+.action-detail{flex:1;min-width:0;padding:2px 0}
+.action-detail summary{color:#153f31;font-size:13px;line-height:1.45;font-weight:650;cursor:pointer}
+.action-detail summary:hover{text-decoration:underline}
+.action-detail[open]{padding-bottom:6px}
+.action-detail p{color:var(--text);margin:5px 0}
+.action-detail h3{font-size:12px;margin:7px 0 2px;color:#335d50}
+.advisory{font-size:12px;margin:7px 0 5px;line-height:1.35}
+.focal-actions{gap:6px}
+.focal-actions .button{max-width:100%;white-space:normal}
+.recommendations>.text-link{margin-top:5px}
+.panel-heading{margin-bottom:7px;flex-wrap:wrap;min-width:0}
+.panel-heading h2,.panel-heading .text-link{min-width:0;max-width:100%}
+.panel-heading .text-link{flex-shrink:1}
+.chart-frame{height:176px;max-width:100%;min-width:0}
+.chart-frame canvas{display:block;max-width:100%;max-height:100%}
+.chart-note{margin-top:4px;line-height:1.35}
+.chart-changes{gap:3px 8px;margin-top:4px}
+.chart-access{margin-top:4px}
+.timeline li{padding-bottom:5px}
+.timeline p{margin-top:1px}
+.table-scroll{width:100%;min-width:0;max-width:100%;overflow-x:auto}
+.incident-table th,.incident-table td{padding:5px 7px}
+.health-list li{padding:5px 0}
+.health-list li>div{min-width:0}
+.dashboard-context{margin-bottom:0}
+@media(min-width:1101px) and (max-width:1280px){
+  .investigation-grid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+}
+@media(max-width:1100px){
+  .investigation-grid,.dashboard-middle,.dashboard-bottom{grid-template-columns:minmax(0,1fr)}
+  .focal-subgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chart-frame{height:210px}
+}
+@media(max-width:600px){
+  .dashboard-kpis,.focal-subgrid{grid-template-columns:minmax(0,1fr)}
+  .chart-frame{height:225px}
+  .timeline li{grid-template-columns:64px 12px minmax(0,1fr);gap:5px}
+  .timeline li:not(:last-child)::before{left:73px}
+  .focal-title h2{font-size:17px}
+}

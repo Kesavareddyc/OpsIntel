@@ -1,0 +1,3482 @@
+{
+  "gate": "G53-V01",
+  "status": "BROWSER_CHECKS_PASSED_VISUAL_REVIEW_PENDING",
+  "checks": [
+    "Actual navigation, incident severity filter, hypothesis/actions and revision evidence.",
+    "Persisted correlation roles, exact raw/signal links and raw event filtering.",
+    "Actual two-revision history, inactive guard, empty state.",
+    "All three screens contained at 1024 and 390 CSS px, in actual browser.",
+    "G53-B01: badge, exact UTC timestamp, review and evidence links remain unbroken; local table scrolling reaches both sides.",
+    "G53-B02: mobile filter card compact; all fields visible, filter apply/clear works; real result-table screenshots captured.",
+    "Explicit acknowledge/start/resolve persisted; stale second tab conflicts; note and confirmation required.",
+    "Local-only network, no unexpected browser writes/errors, CSP and no-store."
+  ],
+  "layouts": {
+    "01-incidents-1672x941": {
+      "viewport": [
+        1672,
+        941
+      ],
+      "clientWidth": 1657,
+      "scrollWidth": 1657,
+      "cards": [
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        }
+      ],
+      "protectedText": 21,
+      "badText": [],
+      "filter": {
+        "height": 203,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 449.65625,
+            "left": 251,
+            "right": 700.65625,
+            "height": 37
+          },
+          {
+            "name": "status",
+            "width": 449.671875,
+            "left": 712.65625,
+            "right": 1162.328125,
+            "height": 37
+          },
+          {
+            "name": "severity",
+            "width": 449.65625,
+            "left": 1174.328125,
+            "right": 1623.984375,
+            "height": 37
+          },
+          {
+            "name": "q",
+            "width": 449.65625,
+            "left": 251,
+            "right": 700.65625,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 449.671875,
+            "left": 712.65625,
+            "right": 1162.328125,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 449.65625,
+            "left": 1174.328125,
+            "right": 1623.984375,
+            "height": 36
+          }
+        ],
+        "resultsTop": 374.1875
+      },
+      "tableFrames": [
+        {
+          "width": 1373,
+          "scrollWidth": 1373,
+          "scrollLeft": 0,
+          "right": 1624
+        }
+      ]
+    },
+    "02-incident-detail-1920x1080": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "cards": [
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1094.515625,
+          "width": 858.515625
+        },
+        {
+          "left": 1106.515625,
+          "right": 1887,
+          "width": 780.484375
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        }
+      ],
+      "protectedText": 3,
+      "badText": [],
+      "filter": null,
+      "tableFrames": [
+        {
+          "width": 1621,
+          "scrollWidth": 1621,
+          "scrollLeft": 0,
+          "right": 1872
+        }
+      ]
+    },
+    "03-workflow-1920x1080": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "cards": [
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1094.515625,
+          "width": 858.515625
+        },
+        {
+          "left": 1106.515625,
+          "right": 1887,
+          "width": 780.484375
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        }
+      ],
+      "protectedText": 3,
+      "badText": [],
+      "filter": null,
+      "tableFrames": [
+        {
+          "width": 1621,
+          "scrollWidth": 1621,
+          "scrollLeft": 0,
+          "right": 1872
+        }
+      ]
+    },
+    "04-evidence-1920x1080": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "cards": [
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1094.515625,
+          "width": 858.515625
+        },
+        {
+          "left": 1106.515625,
+          "right": 1887,
+          "width": 780.484375
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        },
+        {
+          "left": 236,
+          "right": 1887,
+          "width": 1651
+        }
+      ],
+      "protectedText": 3,
+      "badText": [],
+      "filter": null,
+      "tableFrames": [
+        {
+          "width": 1621,
+          "scrollWidth": 1621,
+          "scrollLeft": 0,
+          "right": 1872
+        }
+      ]
+    },
+    "05-correlation-1672x941": {
+      "viewport": [
+        1672,
+        941
+      ],
+      "clientWidth": 1657,
+      "scrollWidth": 1657,
+      "cards": [
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        }
+      ],
+      "protectedText": 189,
+      "badText": [],
+      "filter": {
+        "height": 155,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 449.65625,
+            "left": 251,
+            "right": 700.65625,
+            "height": 37
+          },
+          {
+            "name": "kind",
+            "width": 449.671875,
+            "left": 712.65625,
+            "right": 1162.328125,
+            "height": 37
+          },
+          {
+            "name": "q",
+            "width": 449.65625,
+            "left": 1174.328125,
+            "right": 1623.984375,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 449.65625,
+            "left": 251,
+            "right": 700.65625,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 449.671875,
+            "left": 712.65625,
+            "right": 1162.328125,
+            "height": 36
+          }
+        ],
+        "resultsTop": 383.1875
+      },
+      "tableFrames": [
+        {
+          "width": 1373,
+          "scrollWidth": 1373,
+          "scrollLeft": 0,
+          "right": 1624
+        }
+      ]
+    },
+    "06-raw-event-1672x941": {
+      "viewport": [
+        1672,
+        941
+      ],
+      "clientWidth": 1657,
+      "scrollWidth": 1657,
+      "cards": [
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        }
+      ],
+      "protectedText": 189,
+      "badText": [],
+      "filter": {
+        "height": 155,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 449.65625,
+            "left": 251,
+            "right": 700.65625,
+            "height": 37
+          },
+          {
+            "name": "kind",
+            "width": 449.671875,
+            "left": 712.65625,
+            "right": 1162.328125,
+            "height": 37
+          },
+          {
+            "name": "q",
+            "width": 449.65625,
+            "left": 1174.328125,
+            "right": 1623.984375,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 449.65625,
+            "left": 251,
+            "right": 700.65625,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 449.671875,
+            "left": 712.65625,
+            "right": 1162.328125,
+            "height": 36
+          }
+        ],
+        "resultsTop": 1018.671875
+      },
+      "tableFrames": [
+        {
+          "width": 1373,
+          "scrollWidth": 1373,
+          "scrollLeft": 0,
+          "right": 1624
+        }
+      ]
+    },
+    "07-signal-1672x941": {
+      "viewport": [
+        1672,
+        941
+      ],
+      "clientWidth": 1657,
+      "scrollWidth": 1657,
+      "cards": [
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        }
+      ],
+      "protectedText": 189,
+      "badText": [],
+      "filter": {
+        "height": 155,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 449.65625,
+            "left": 251,
+            "right": 700.65625,
+            "height": 37
+          },
+          {
+            "name": "kind",
+            "width": 449.671875,
+            "left": 712.65625,
+            "right": 1162.328125,
+            "height": 37
+          },
+          {
+            "name": "q",
+            "width": 449.65625,
+            "left": 1174.328125,
+            "right": 1623.984375,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 449.65625,
+            "left": 251,
+            "right": 700.65625,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 449.671875,
+            "left": 712.65625,
+            "right": 1162.328125,
+            "height": 36
+          }
+        ],
+        "resultsTop": 911.1875
+      },
+      "tableFrames": [
+        {
+          "width": 1373,
+          "scrollWidth": 1373,
+          "scrollLeft": 0,
+          "right": 1624
+        }
+      ]
+    },
+    "08-historical-1672x941": {
+      "viewport": [
+        1672,
+        941
+      ],
+      "clientWidth": 1657,
+      "scrollWidth": 1657,
+      "cards": [
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 964.609375,
+          "width": 728.609375
+        },
+        {
+          "left": 976.609375,
+          "right": 1639,
+          "width": 662.390625
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        }
+      ],
+      "protectedText": 6,
+      "badText": [],
+      "filter": null,
+      "tableFrames": [
+        {
+          "width": 1373,
+          "scrollWidth": 1373,
+          "scrollLeft": 0,
+          "right": 1624
+        }
+      ]
+    },
+    "09-incidents-narrow": {
+      "viewport": [
+        1024,
+        768
+      ],
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "cards": [
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        }
+      ],
+      "protectedText": 21,
+      "badText": [],
+      "filter": {
+        "height": 272,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 37
+          },
+          {
+            "name": "status",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 37
+          },
+          {
+            "name": "severity",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 37
+          },
+          {
+            "name": "q",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 36
+          }
+        ],
+        "resultsTop": 443.1875
+      },
+      "tableFrames": [
+        {
+          "width": 755,
+          "scrollWidth": 970,
+          "scrollLeft": 0,
+          "right": 980
+        }
+      ]
+    },
+    "10-detail-narrow": {
+      "viewport": [
+        1024,
+        768
+      ],
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "cards": [
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        }
+      ],
+      "protectedText": 3,
+      "badText": [],
+      "filter": null,
+      "tableFrames": [
+        {
+          "width": 755,
+          "scrollWidth": 755,
+          "scrollLeft": 0,
+          "right": 980
+        }
+      ]
+    },
+    "11-events-narrow": {
+      "viewport": [
+        1024,
+        768
+      ],
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "cards": [
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        }
+      ],
+      "protectedText": 189,
+      "badText": [],
+      "filter": {
+        "height": 223,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 37
+          },
+          {
+            "name": "kind",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 37
+          },
+          {
+            "name": "q",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 36
+          }
+        ],
+        "resultsTop": 451.1875
+      },
+      "tableFrames": [
+        {
+          "width": 755,
+          "scrollWidth": 782,
+          "scrollLeft": 0,
+          "right": 980
+        }
+      ]
+    },
+    "16-incidents-narrow-table-left": {
+      "viewport": [
+        1024,
+        768
+      ],
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "cards": [
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        }
+      ],
+      "protectedText": 21,
+      "badText": [],
+      "filter": {
+        "height": 272,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 37
+          },
+          {
+            "name": "status",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 37
+          },
+          {
+            "name": "severity",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 37
+          },
+          {
+            "name": "q",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 36
+          }
+        ],
+        "resultsTop": 443.1875
+      },
+      "tableFrames": [
+        {
+          "width": 755,
+          "scrollWidth": 970,
+          "scrollLeft": 0,
+          "right": 980
+        }
+      ]
+    },
+    "16-incidents-narrow-table-right": {
+      "viewport": [
+        1024,
+        768
+      ],
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "cards": [
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        },
+        {
+          "left": 210,
+          "right": 995,
+          "width": 785
+        }
+      ],
+      "protectedText": 21,
+      "badText": [],
+      "filter": {
+        "height": 272,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 37
+          },
+          {
+            "name": "status",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 37
+          },
+          {
+            "name": "severity",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 37
+          },
+          {
+            "name": "q",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 371.5,
+            "left": 225,
+            "right": 596.5,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 371.5,
+            "left": 608.5,
+            "right": 980,
+            "height": 36
+          }
+        ],
+        "resultsTop": 443.1875
+      },
+      "tableFrames": [
+        {
+          "width": 755,
+          "scrollWidth": 970,
+          "scrollLeft": 215,
+          "right": 980
+        }
+      ]
+    },
+    "12-incidents-mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        }
+      ],
+      "protectedText": 21,
+      "badText": [],
+      "filter": {
+        "height": 368,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "status",
+            "width": 160.5,
+            "left": 23,
+            "right": 183.5,
+            "height": 36
+          },
+          {
+            "name": "severity",
+            "width": 160.5,
+            "left": 191.5,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "q",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          }
+        ],
+        "resultsTop": 684.875
+      },
+      "tableFrames": [
+        {
+          "width": 325,
+          "scrollWidth": 970,
+          "scrollLeft": 0,
+          "right": 350
+        }
+      ]
+    },
+    "13-detail-mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        }
+      ],
+      "protectedText": 3,
+      "badText": [],
+      "filter": null,
+      "tableFrames": [
+        {
+          "width": 325,
+          "scrollWidth": 640,
+          "scrollLeft": 0,
+          "right": 350
+        }
+      ]
+    },
+    "14-events-mobile": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        }
+      ],
+      "protectedText": 189,
+      "badText": [],
+      "filter": {
+        "height": 306,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 160.5,
+            "left": 23,
+            "right": 183.5,
+            "height": 36
+          },
+          {
+            "name": "kind",
+            "width": 160.5,
+            "left": 191.5,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "q",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          }
+        ],
+        "resultsTop": 732.875
+      },
+      "tableFrames": [
+        {
+          "width": 325,
+          "scrollWidth": 782,
+          "scrollLeft": 0,
+          "right": 350
+        }
+      ]
+    },
+    "17-incidents-mobile-table-left": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        }
+      ],
+      "protectedText": 21,
+      "badText": [],
+      "filter": {
+        "height": 368,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "status",
+            "width": 160.5,
+            "left": 23,
+            "right": 183.5,
+            "height": 36
+          },
+          {
+            "name": "severity",
+            "width": 160.5,
+            "left": 191.5,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "q",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          }
+        ],
+        "resultsTop": 684.875
+      },
+      "tableFrames": [
+        {
+          "width": 325,
+          "scrollWidth": 970,
+          "scrollLeft": 0,
+          "right": 350
+        }
+      ]
+    },
+    "17-incidents-mobile-table-right": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        }
+      ],
+      "protectedText": 21,
+      "badText": [],
+      "filter": {
+        "height": 368,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "status",
+            "width": 160.5,
+            "left": 23,
+            "right": 183.5,
+            "height": 36
+          },
+          {
+            "name": "severity",
+            "width": 160.5,
+            "left": 191.5,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "q",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          }
+        ],
+        "resultsTop": 684.875
+      },
+      "tableFrames": [
+        {
+          "width": 325,
+          "scrollWidth": 970,
+          "scrollLeft": 645,
+          "right": 350
+        }
+      ]
+    },
+    "18-revisions-mobile-table-left": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        }
+      ],
+      "protectedText": 3,
+      "badText": [],
+      "filter": null,
+      "tableFrames": [
+        {
+          "width": 325,
+          "scrollWidth": 640,
+          "scrollLeft": 0,
+          "right": 350
+        }
+      ]
+    },
+    "18-revisions-mobile-table-right": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        }
+      ],
+      "protectedText": 3,
+      "badText": [],
+      "filter": null,
+      "tableFrames": [
+        {
+          "width": 325,
+          "scrollWidth": 640,
+          "scrollLeft": 315,
+          "right": 350
+        }
+      ]
+    },
+    "19-events-mobile-table-left": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        }
+      ],
+      "protectedText": 189,
+      "badText": [],
+      "filter": {
+        "height": 306,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 160.5,
+            "left": 23,
+            "right": 183.5,
+            "height": 36
+          },
+          {
+            "name": "kind",
+            "width": 160.5,
+            "left": 191.5,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "q",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          }
+        ],
+        "resultsTop": 732.875
+      },
+      "tableFrames": [
+        {
+          "width": 325,
+          "scrollWidth": 782,
+          "scrollLeft": 0,
+          "right": 350
+        }
+      ]
+    },
+    "19-events-mobile-table-right": {
+      "viewport": [
+        390,
+        844
+      ],
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "cards": [
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        },
+        {
+          "left": 12,
+          "right": 363,
+          "width": 351
+        }
+      ],
+      "protectedText": 189,
+      "badText": [],
+      "filter": {
+        "height": 306,
+        "fields": [
+          {
+            "name": "service_id",
+            "width": 160.5,
+            "left": 23,
+            "right": 183.5,
+            "height": 36
+          },
+          {
+            "name": "kind",
+            "width": 160.5,
+            "left": 191.5,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "q",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "from",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          },
+          {
+            "name": "to",
+            "width": 329,
+            "left": 23,
+            "right": 352,
+            "height": 36
+          }
+        ],
+        "resultsTop": 732.875
+      },
+      "tableFrames": [
+        {
+          "width": 325,
+          "scrollWidth": 782,
+          "scrollLeft": 457,
+          "right": 350
+        }
+      ]
+    },
+    "15-resolved-workflow-1672x941": {
+      "viewport": [
+        1672,
+        941
+      ],
+      "clientWidth": 1657,
+      "scrollWidth": 1657,
+      "cards": [
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 964.609375,
+          "width": 728.609375
+        },
+        {
+          "left": 976.609375,
+          "right": 1639,
+          "width": 662.390625
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        },
+        {
+          "left": 236,
+          "right": 1639,
+          "width": 1403
+        }
+      ],
+      "protectedText": 3,
+      "badText": [],
+      "filter": null,
+      "tableFrames": [
+        {
+          "width": 1373,
+          "scrollWidth": 1373,
+          "scrollLeft": 0,
+          "right": 1624
+        }
+      ]
+    }
+  },
+  "protected_before": {
+    "data\\opsintel.sqlite3": null,
+    "requirements.txt": "e46a3b4da3148b0f17a61ffdd841e148b5e95fc12abd34764e441b8abec4d886",
+    "requirements-linux.lock": "659c3bad733ab64a837db22c80f3104c25867aa3358f0f39bf70636b4f0bcab4",
+    "docs\\Blueprint Reference.md": "8fc4258bc9ad64b2b9ab77f3118c0979896c3c121e19a29c55075da042d595ff",
+    "docs\\OpsIntel Operations Dashboard Interface.png": "32ccd19feb73b15276f0a956a0d9a11bde4b2ded2ba85b92059ac69824cd601a",
+    "app\\static\\vendor\\chart.umd.min.js": "3f288f4f26882c26b58931fb586a9b4f30370b5de38d69dc005b0bd05b08e113"
+  },
+  "environment": {
+    "platform": "Windows",
+    "python": "3.12.10",
+    "sqlite": "3.49.1",
+    "pins": {
+      "alembic": "1.20.1",
+      "annotated-doc": "0.0.7",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "certifi": "2026.11.20",
+      "click": "8.5.1",
+      "fastapi": "0.168.3",
+      "greenlet": "3.5.6",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.29.0",
+      "idna": "3.22",
+      "iniconfig": "2.3.1",
+      "jinja2": "3.1.6",
+      "mako": "1.4.3",
+      "markupsafe": "3.0.4",
+      "opentelemetry-api": "1.46.2",
+      "packaging": "26.4",
+      "pluggy": "1.7.0",
+      "pydantic": "2.14.4",
+      "pydantic-core": "2.50.5",
+      "pygments": "2.21.0",
+      "pytest": "9.2.0",
+      "python-multipart": "0.0.37",
+      "sqlalchemy": "2.1.10",
+      "starlette": "1.11.2",
+      "typing-extensions": "4.16.0",
+      "typing-inspection": "0.4.5",
+      "uvicorn": "0.58.0"
+    },
+    "pin_mismatches": {},
+    "approved_runtime_exact": false
+  },
+  "http_comparison": {
+    "all": 3,
+    "critical": 1,
+    "open": 3,
+    "service": 1,
+    "raw": 25,
+    "raw-page-two": 25,
+    "logs": 6,
+    "correlated": 25,
+    "history": {
+      "dataset": "2",
+      "incident": "4",
+      "old_revision": "4",
+      "new_revision": "5"
+    }
+  },
+  "browser": {
+    "browser": "Chrome/159.0.8154.113",
+    "protocol": "1.3"
+  },
+  "browser_observation": {
+    "requests": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "request_id": "055C6C53A333388FB535159D0B08B9A1"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.2"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.3"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.4"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "request_id": "30316.5"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "request_id": "30316.6"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/favicon.ico",
+        "request_id": "30316.12"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "request_id": "1105C54304503452D03075E9D8E1BE4F"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.14"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.15"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.16"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.17"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents?severity=critical",
+        "request_id": "577EC4882A2670E890EC13FD4FCC31AF"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.23"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.24"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.25"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.26"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "request_id": "4EF7CA16678EA4346549362280204342"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.32"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.33"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.34"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.35"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/events?incident_id=1&revision_id=1",
+        "request_id": "C6A6858BBE9264222EA3885082C6D267"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.41"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.42"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.43"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.44"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/events?event_id=37210&incident_id=1&revision_id=1",
+        "request_id": "7A31B81E778AA1994AAA597928FC4762"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.50"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.51"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.52"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.53"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/events?signal_id=4&incident_id=1&revision_id=1",
+        "request_id": "D5725C129C49C2A7CF4554C7F5AF0928"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.59"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.60"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.61"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.62"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/events",
+        "request_id": "17AD89083138228169567B5745C1C6ED"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.68"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.69"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.70"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.71"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/events?kind=log",
+        "request_id": "575F0092D1C4E23D0B825FFA26005F70"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.77"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.78"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.79"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.80"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/2/incidents/4?revision_id=4",
+        "request_id": "CA41BDE64042F91D9BBBCFF10F61DDF1"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.86"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.87"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.88"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.89"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/2/incidents/4",
+        "request_id": "C3778C9D3FEC4B446BFA6C0CAC531BC1"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.95"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.96"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.97"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.98"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/3/incidents",
+        "request_id": "9B03D3B9273A12B0AF821BA4ADFB8BED"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.104"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.105"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.106"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.107"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "request_id": "5B7367865A5459C8DF3BDCC1717E870F"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.113"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.114"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.115"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.116"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "request_id": "0CAD2E944CDA6AAA54299BA94E7381C9"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.122"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.123"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.124"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.125"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/events?incident_id=1&revision_id=1",
+        "request_id": "5123D21C4243F1F5681D9C8C11186DCD"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.131"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.132"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.133"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.134"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "request_id": "6C67A5CA97FB51BB16327CE37680D2EA"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.140"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.141"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.142"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.143"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "request_id": "E293821F427637A723D2078B25855D1E"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.149"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.150"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.151"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.152"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "request_id": "F2824286FC4376ABC6DCF7E575C73BE0"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.158"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.159"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.160"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.161"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/events?incident_id=1&revision_id=1",
+        "request_id": "9085B67BA14F1F666553D0F73B2017A6"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.167"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.168"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.169"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.170"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "request_id": "68201674B782712767CD0C1E3F5617DA"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.176"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.177"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.178"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.179"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents?severity=critical",
+        "request_id": "5CAAA66DA1E363BADECB3741A8A0CA5C"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.185"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.186"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.187"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.188"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "request_id": "41D993FE04E431B4CA0113C0FE48C3D7"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.194"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.195"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.196"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.197"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "request_id": "A027362FCB075011A15502C886457CA4"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.203"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.204"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.205"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.206"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/events?incident_id=1&revision_id=1",
+        "request_id": "3301BF9F4C7F02903A8D5532E9E3F33F"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.212"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.213"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.214"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.215"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "request_id": "D2F4EFE488A50AF8A48F4582DAF38B22"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.221"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.222"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.223"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.224"
+      },
+      {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "request_id": "30316.229"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "request_id": "E771323A383FBFB43D4267A6458C3465"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.231"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.232"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.233"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.234"
+      },
+      {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "request_id": "30316.239"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "request_id": "62FBC98533A725EB9F734509C1BAA33D"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.241"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.242"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.243"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.244"
+      },
+      {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "request_id": "30316.249"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "request_id": "0341D893C623CA8353FC25FC49BDBD55"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "30316.251"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "30316.252"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "30316.253"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "30316.254"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "request_id": "EF114BAF6A7F89D40FB3693580D1892F"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "8788.2"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "8788.3"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "8788.4"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "request_id": "8788.5"
+      },
+      {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "request_id": "8788.10"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "055C6C53A333388FB535159D0B08B9A1"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.2"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.5"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.6"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.4"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.3"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.ico",
+        "status": 404,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.12"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "1105C54304503452D03075E9D8E1BE4F"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.14"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.17"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.16"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.15"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents?severity=critical",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "577EC4882A2670E890EC13FD4FCC31AF"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.26"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.23"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.25"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.24"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "4EF7CA16678EA4346549362280204342"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.35"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.34"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.32"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.33"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/events?incident_id=1&revision_id=1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "C6A6858BBE9264222EA3885082C6D267"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.41"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.44"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.43"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.42"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/events?event_id=37210&incident_id=1&revision_id=1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "7A31B81E778AA1994AAA597928FC4762"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.50"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.53"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.52"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.51"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/events?signal_id=4&incident_id=1&revision_id=1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "D5725C129C49C2A7CF4554C7F5AF0928"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.59"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.62"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.61"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.60"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/events",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "17AD89083138228169567B5745C1C6ED"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.68"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.71"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.70"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.69"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/events?kind=log",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "575F0092D1C4E23D0B825FFA26005F70"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.77"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.80"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.79"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.78"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/2/incidents/4?revision_id=4",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "CA41BDE64042F91D9BBBCFF10F61DDF1"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.89"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.86"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.88"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.87"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/2/incidents/4",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "C3778C9D3FEC4B446BFA6C0CAC531BC1"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.95"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.98"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.97"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.96"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/3/incidents",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "9B03D3B9273A12B0AF821BA4ADFB8BED"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.104"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.107"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.106"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.105"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "5B7367865A5459C8DF3BDCC1717E870F"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.113"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.116"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.115"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.114"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "0CAD2E944CDA6AAA54299BA94E7381C9"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.125"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.122"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.124"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.123"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/events?incident_id=1&revision_id=1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "5123D21C4243F1F5681D9C8C11186DCD"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.131"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.134"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.133"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.132"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "6C67A5CA97FB51BB16327CE37680D2EA"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.143"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.140"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.142"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.141"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "E293821F427637A723D2078B25855D1E"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.152"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.149"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.151"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.150"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "F2824286FC4376ABC6DCF7E575C73BE0"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.161"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.158"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.160"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.159"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/events?incident_id=1&revision_id=1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "9085B67BA14F1F666553D0F73B2017A6"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.167"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.170"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.169"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.168"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "68201674B782712767CD0C1E3F5617DA"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.176"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.179"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.178"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.177"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents?severity=critical",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "5CAAA66DA1E363BADECB3741A8A0CA5C"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.188"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.185"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.187"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.186"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "41D993FE04E431B4CA0113C0FE48C3D7"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.197"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.194"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.196"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.195"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "A027362FCB075011A15502C886457CA4"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.203"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.206"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.205"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.204"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/events?incident_id=1&revision_id=1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "3301BF9F4C7F02903A8D5532E9E3F33F"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.215"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.212"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.214"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.213"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "D2F4EFE488A50AF8A48F4582DAF38B22"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.221"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.224"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.223"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.222"
+      },
+      {
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.229"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "E771323A383FBFB43D4267A6458C3465"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.234"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.231"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.233"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.232"
+      },
+      {
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.239"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "62FBC98533A725EB9F734509C1BAA33D"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.241"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.244"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.243"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.242"
+      },
+      {
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.249"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "0341D893C623CA8353FC25FC49BDBD55"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.251"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.254"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.253"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "30316.252"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "EF114BAF6A7F89D40FB3693580D1892F"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/investigation.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "8788.5"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "8788.2"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "8788.4"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "8788.3"
+      },
+      {
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "status": 409,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "8788.10"
+      }
+    ],
+    "javascript_errors": [],
+    "resource_log_errors": [
+      {
+        "kind": "network",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://127.0.0.1:8000/favicon.ico"
+      },
+      {
+        "kind": "network",
+        "text": "Failed to load resource: the server responded with a status of 409 (Conflict)",
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands"
+      }
+    ],
+    "loading_failures": [],
+    "dialogs": 0
+  },
+  "protected_after": {
+    "data\\opsintel.sqlite3": null,
+    "requirements.txt": "e46a3b4da3148b0f17a61ffdd841e148b5e95fc12abd34764e441b8abec4d886",
+    "requirements-linux.lock": "659c3bad733ab64a837db22c80f3104c25867aa3358f0f39bf70636b4f0bcab4",
+    "docs\\Blueprint Reference.md": "8fc4258bc9ad64b2b9ab77f3118c0979896c3c121e19a29c55075da042d595ff",
+    "docs\\OpsIntel Operations Dashboard Interface.png": "32ccd19feb73b15276f0a956a0d9a11bde4b2ded2ba85b92059ac69824cd601a",
+    "app\\static\\vendor\\chart.umd.min.js": "3f288f4f26882c26b58931fb586a9b4f30370b5de38d69dc005b0bd05b08e113"
+  },
+  "protected_unchanged": true,
+  "finished_at_utc": "2026-12-22T03:05:04.183218+00:00"
+}

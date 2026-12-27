@@ -1,0 +1,1654 @@
+{
+  "gate": "G52-V01",
+  "status": "BROWSER_CHECKS_PASSED_VISUAL_REVIEW_PENDING",
+  "checks": [
+    "Full canonical demo, actual charts, true KPI/focal, desktop panels and screenshots.",
+    "Narrow desktop and mobile stacking, actual chart and table within viewport; non-overlapping ticks.",
+    "Compact action titles expand to full unchanged stored advice and rationale on mobile.",
+    "Read-only service selection and clearing.",
+    "Explicit start succeeds once; stale second tab conflicts without retry.",
+    "Empty/inactive dashboard: true zero recorded incidents, null metrics and no writes/plot.",
+    "Exact persisted revision link.",
+    "Browser network local only; guarded writes and security headers."
+  ],
+  "layouts": {
+    "01-dashboard-1672x941": {
+      "viewport": [
+        1672,
+        941
+      ],
+      "scrollWidth": 1657,
+      "header": {
+        "left": 0,
+        "right": 1657,
+        "top": 0,
+        "bottom": 66,
+        "width": 1657,
+        "height": 66
+      },
+      "workspace": {
+        "left": 218,
+        "right": 1657,
+        "top": 66,
+        "bottom": 1259.375,
+        "width": 1439,
+        "height": 1193.375
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 218,
+        "top": 66,
+        "bottom": 1259.375,
+        "width": 218,
+        "height": 1193.375
+      },
+      "sidebarVisible": true,
+      "toggleVisible": false,
+      "headerColor": "rgb(17, 26, 44)",
+      "sidebarColor": "rgb(20, 29, 49)",
+      "workspaceColor": "rgb(243, 245, 250)",
+      "controls": [
+        {
+          "id": "dataset-select",
+          "left": 1005,
+          "right": 1265
+        },
+        {
+          "id": "dataset-apply",
+          "left": 1273,
+          "right": 1335
+        },
+        {
+          "id": "range-select",
+          "left": 1343,
+          "right": 1488
+        },
+        {
+          "id": "refresh",
+          "left": 1496,
+          "right": 1534
+        },
+        {
+          "id": "analyze",
+          "left": 1542,
+          "right": 1639
+        }
+      ],
+      "chartVersion": "4.6.2"
+    },
+    "02-dashboard-1920x1080": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollWidth": 1905,
+      "header": {
+        "left": 0,
+        "right": 1905,
+        "top": 0,
+        "bottom": 66,
+        "width": 1905,
+        "height": 66
+      },
+      "workspace": {
+        "left": 218,
+        "right": 1905,
+        "top": 66,
+        "bottom": 1259.375,
+        "width": 1687,
+        "height": 1193.375
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 218,
+        "top": 66,
+        "bottom": 1259.375,
+        "width": 218,
+        "height": 1193.375
+      },
+      "sidebarVisible": true,
+      "toggleVisible": false,
+      "headerColor": "rgb(17, 26, 44)",
+      "sidebarColor": "rgb(20, 29, 49)",
+      "workspaceColor": "rgb(243, 245, 250)",
+      "controls": [
+        {
+          "id": "dataset-select",
+          "left": 1253,
+          "right": 1513
+        },
+        {
+          "id": "dataset-apply",
+          "left": 1521,
+          "right": 1583
+        },
+        {
+          "id": "range-select",
+          "left": 1591,
+          "right": 1736
+        },
+        {
+          "id": "refresh",
+          "left": 1744,
+          "right": 1782
+        },
+        {
+          "id": "analyze",
+          "left": 1790,
+          "right": 1887
+        }
+      ],
+      "chartVersion": "4.6.2"
+    },
+    "03-desktop-lower-1920x1080": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollWidth": 1905,
+      "header": {
+        "left": 0,
+        "right": 1905,
+        "top": 0,
+        "bottom": 66,
+        "width": 1905,
+        "height": 66
+      },
+      "workspace": {
+        "left": 218,
+        "right": 1905,
+        "top": -40,
+        "bottom": 1153.375,
+        "width": 1687,
+        "height": 1193.375
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 218,
+        "top": -40,
+        "bottom": 1153.375,
+        "width": 218,
+        "height": 1193.375
+      },
+      "sidebarVisible": true,
+      "toggleVisible": false,
+      "headerColor": "rgb(17, 26, 44)",
+      "sidebarColor": "rgb(20, 29, 49)",
+      "workspaceColor": "rgb(243, 245, 250)",
+      "controls": [
+        {
+          "id": "dataset-select",
+          "left": 1253,
+          "right": 1513
+        },
+        {
+          "id": "dataset-apply",
+          "left": 1521,
+          "right": 1583
+        },
+        {
+          "id": "range-select",
+          "left": 1591,
+          "right": 1736
+        },
+        {
+          "id": "refresh",
+          "left": 1744,
+          "right": 1782
+        },
+        {
+          "id": "analyze",
+          "left": 1790,
+          "right": 1887
+        }
+      ],
+      "chartVersion": "4.6.2"
+    },
+    "07-dashboard-1024x768": {
+      "viewport": [
+        1024,
+        768
+      ],
+      "scrollWidth": 1009,
+      "sidebarWidth": 196,
+      "controls": [
+        [
+          208,
+          398
+        ],
+        [
+          406,
+          468
+        ],
+        [
+          474,
+          610
+        ],
+        [
+          616,
+          654
+        ],
+        [
+          660,
+          757
+        ]
+      ]
+    },
+    "04-dashboard-mobile-390x844": {
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 375,
+      "header": {
+        "left": 0,
+        "right": 375,
+        "top": 0,
+        "bottom": 171,
+        "width": 375,
+        "height": 171
+      },
+      "workspace": {
+        "left": 0,
+        "right": 375,
+        "top": 171,
+        "bottom": 2982.546875,
+        "width": 375,
+        "height": 2811.546875
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "sidebarVisible": false,
+      "toggleVisible": true,
+      "headerColor": "rgb(17, 26, 44)",
+      "sidebarColor": "rgb(20, 29, 49)",
+      "workspaceColor": "rgb(243, 245, 250)",
+      "controls": [
+        {
+          "id": "dataset-select",
+          "left": 12,
+          "right": 293
+        },
+        {
+          "id": "dataset-apply",
+          "left": 301,
+          "right": 363
+        },
+        {
+          "id": "range-select",
+          "left": 12,
+          "right": 157
+        },
+        {
+          "id": "refresh",
+          "left": 165,
+          "right": 203
+        },
+        {
+          "id": "analyze",
+          "left": 211,
+          "right": 308
+        }
+      ],
+      "chartVersion": "4.6.2"
+    },
+    "05-mobile-chart-390x844": {
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 375,
+      "header": {
+        "left": 0,
+        "right": 375,
+        "top": -1657,
+        "bottom": -1486,
+        "width": 375,
+        "height": 171
+      },
+      "workspace": {
+        "left": 0,
+        "right": 375,
+        "top": -1486,
+        "bottom": 1325.546875,
+        "width": 375,
+        "height": 2811.546875
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "sidebarVisible": false,
+      "toggleVisible": true,
+      "headerColor": "rgb(17, 26, 44)",
+      "sidebarColor": "rgb(20, 29, 49)",
+      "workspaceColor": "rgb(243, 245, 250)",
+      "controls": [
+        {
+          "id": "dataset-select",
+          "left": 12,
+          "right": 293
+        },
+        {
+          "id": "dataset-apply",
+          "left": 301,
+          "right": 363
+        },
+        {
+          "id": "range-select",
+          "left": 12,
+          "right": 157
+        },
+        {
+          "id": "refresh",
+          "left": 165,
+          "right": 203
+        },
+        {
+          "id": "analyze",
+          "left": 211,
+          "right": 308
+        }
+      ],
+      "chartVersion": "4.6.2"
+    },
+    "06-mobile-table-390x844": {
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 375,
+      "header": {
+        "left": 0,
+        "right": 375,
+        "top": -2139,
+        "bottom": -1968,
+        "width": 375,
+        "height": 171
+      },
+      "workspace": {
+        "left": 0,
+        "right": 375,
+        "top": -1968,
+        "bottom": 843.546875,
+        "width": 375,
+        "height": 2811.546875
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 0,
+        "top": 0,
+        "bottom": 0,
+        "width": 0,
+        "height": 0
+      },
+      "sidebarVisible": false,
+      "toggleVisible": true,
+      "headerColor": "rgb(17, 26, 44)",
+      "sidebarColor": "rgb(20, 29, 49)",
+      "workspaceColor": "rgb(243, 245, 250)",
+      "controls": [
+        {
+          "id": "dataset-select",
+          "left": 12,
+          "right": 293
+        },
+        {
+          "id": "dataset-apply",
+          "left": 301,
+          "right": 363
+        },
+        {
+          "id": "range-select",
+          "left": 12,
+          "right": 157
+        },
+        {
+          "id": "refresh",
+          "left": 165,
+          "right": 203
+        },
+        {
+          "id": "analyze",
+          "left": 211,
+          "right": 308
+        }
+      ],
+      "chartVersion": "4.6.2"
+    },
+    "08-empty-inactive-1672x941": {
+      "viewport": [
+        1672,
+        941
+      ],
+      "scrollWidth": 1657,
+      "header": {
+        "left": 0,
+        "right": 1657,
+        "top": 0,
+        "bottom": 66,
+        "width": 1657,
+        "height": 66
+      },
+      "workspace": {
+        "left": 218,
+        "right": 1657,
+        "top": 66,
+        "bottom": 945,
+        "width": 1439,
+        "height": 879
+      },
+      "sidebar": {
+        "left": 0,
+        "right": 218,
+        "top": 66,
+        "bottom": 945,
+        "width": 218,
+        "height": 879
+      },
+      "sidebarVisible": true,
+      "toggleVisible": false,
+      "headerColor": "rgb(17, 26, 44)",
+      "sidebarColor": "rgb(20, 29, 49)",
+      "workspaceColor": "rgb(243, 245, 250)",
+      "controls": [
+        {
+          "id": "dataset-select",
+          "left": 1263,
+          "right": 1523
+        },
+        {
+          "id": "dataset-apply",
+          "left": 1531,
+          "right": 1593
+        },
+        {
+          "id": "refresh",
+          "left": 1601,
+          "right": 1639
+        }
+      ],
+      "chartVersion": "4.6.2"
+    }
+  },
+  "protected_before": {
+    "data\\opsintel.sqlite3": null,
+    "requirements.txt": "e46a3b4da3148b0f17a61ffdd841e148b5e95fc12abd34764e441b8abec4d886",
+    "requirements-linux.lock": "659c3bad733ab64a837db22c80f3104c25867aa3358f0f39bf70636b4f0bcab4",
+    "docs\\Blueprint Reference.md": "8fc4258bc9ad64b2b9ab77f3118c0979896c3c121e19a29c55075da042d595ff",
+    "docs\\OpsIntel Operations Dashboard Interface.png": "32ccd19feb73b15276f0a956a0d9a11bde4b2ded2ba85b92059ac69824cd601a",
+    "app\\static\\vendor\\chart.umd.min.js": "3f288f4f26882c26b58931fb586a9b4f30370b5de38d69dc005b0bd05b08e113"
+  },
+  "started_at_utc": "2026-12-21T03:53:35.644298+00:00",
+  "environment": {
+    "platform": "Windows",
+    "python": "3.12.10",
+    "sqlite": "3.49.1",
+    "pins": {
+      "alembic": "1.20.1",
+      "annotated-doc": "0.0.7",
+      "annotated-types": "0.8.0",
+      "anyio": "4.16.0",
+      "certifi": "2026.11.20",
+      "click": "8.5.1",
+      "fastapi": "0.168.3",
+      "greenlet": "3.5.6",
+      "h11": "0.16.0",
+      "httpcore": "1.0.9",
+      "httpx": "0.29.0",
+      "idna": "3.22",
+      "iniconfig": "2.3.1",
+      "jinja2": "3.1.6",
+      "mako": "1.4.3",
+      "markupsafe": "3.0.4",
+      "opentelemetry-api": "1.46.2",
+      "packaging": "26.4",
+      "pluggy": "1.7.0",
+      "pydantic": "2.14.4",
+      "pydantic-core": "2.50.5",
+      "pygments": "2.21.0",
+      "pytest": "9.2.0",
+      "python-multipart": "0.0.37",
+      "sqlalchemy": "2.1.10",
+      "starlette": "1.11.2",
+      "typing-extensions": "4.16.0",
+      "typing-inspection": "0.4.5",
+      "uvicorn": "0.58.0"
+    },
+    "pin_mismatches": {},
+    "approved_runtime_exact": false
+  },
+  "demo_http_comparison": {
+    "active_count": "3",
+    "focal_id": "1",
+    "focal_revision": "1",
+    "hypothesis": "H_DB_POOL",
+    "kpis": [
+      "3",
+      0.2779186935371786,
+      127.45656706045865,
+      25.95798611111111
+    ],
+    "chart_points": 4318,
+    "chart_streams": 3,
+    "service_health": {
+      "Order Service": "unhealthy",
+      "Payment Service": "healthy",
+      "User Service": "healthy",
+      "Web Service": "degraded"
+    },
+    "recommendation_count": 4,
+    "timeline_total": "57"
+  },
+  "browser": {
+    "browser": "Chrome/159.0.8154.108",
+    "protocol": "1.3"
+  },
+  "responsive_diagnostics": {
+    "01-dashboard-1672x941": {
+      "clientWidth": 1657,
+      "scrollWidth": 1657,
+      "documentHeight": 1259,
+      "canvasWidth": 746.8,
+      "frameWidth": 747,
+      "panels": [
+        {
+          "selector": ".dashboard-kpis",
+          "top": 192.1875,
+          "bottom": 302.640625,
+          "height": 110.453125
+        },
+        {
+          "selector": ".investigation-grid",
+          "top": 314.640625,
+          "bottom": 605.34375,
+          "height": 290.703125
+        },
+        {
+          "selector": ".dashboard-middle",
+          "top": 617.34375,
+          "bottom": 919.25,
+          "height": 301.90625
+        },
+        {
+          "selector": ".dashboard-bottom",
+          "top": 931.25,
+          "bottom": 1186.375,
+          "height": 255.125
+        }
+      ],
+      "ticks": [
+        {
+          "label": "01-14 12:00",
+          "x": 57.4,
+          "width": 58
+        },
+        {
+          "label": "01-14 18:00",
+          "x": 212.9,
+          "width": 58
+        },
+        {
+          "label": "01-15 00:00",
+          "x": 368.4,
+          "width": 58
+        },
+        {
+          "label": "01-15 06:00",
+          "x": 523.9,
+          "width": 58
+        },
+        {
+          "label": "01-15 12:00",
+          "x": 679.4,
+          "width": 58
+        }
+      ],
+      "beyond": [],
+      "ticksSeparated": true
+    },
+    "02-dashboard-1920x1080": {
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "documentHeight": 1259,
+      "canvasWidth": 884.5,
+      "frameWidth": 885,
+      "panels": [
+        {
+          "selector": ".dashboard-kpis",
+          "top": 192.1875,
+          "bottom": 302.640625,
+          "height": 110.453125
+        },
+        {
+          "selector": ".investigation-grid",
+          "top": 314.640625,
+          "bottom": 605.34375,
+          "height": 290.703125
+        },
+        {
+          "selector": ".dashboard-middle",
+          "top": 617.34375,
+          "bottom": 919.25,
+          "height": 301.90625
+        },
+        {
+          "selector": ".dashboard-bottom",
+          "top": 931.25,
+          "bottom": 1186.375,
+          "height": 255.125
+        }
+      ],
+      "ticks": [
+        {
+          "label": "01-14 12:00",
+          "x": 57.4,
+          "width": 58
+        },
+        {
+          "label": "01-14 18:00",
+          "x": 247.32500000000002,
+          "width": 58
+        },
+        {
+          "label": "01-15 00:00",
+          "x": 437.25,
+          "width": 58
+        },
+        {
+          "label": "01-15 06:00",
+          "x": 627.1750000000001,
+          "width": 58
+        },
+        {
+          "label": "01-15 12:00",
+          "x": 817.1,
+          "width": 58
+        }
+      ],
+      "beyond": [],
+      "ticksSeparated": true
+    },
+    "03-desktop-lower-1920x1080": {
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "documentHeight": 1259,
+      "canvasWidth": 884.5,
+      "frameWidth": 885,
+      "panels": [
+        {
+          "selector": ".dashboard-kpis",
+          "top": 192.1875,
+          "bottom": 302.640625,
+          "height": 110.453125
+        },
+        {
+          "selector": ".investigation-grid",
+          "top": 314.640625,
+          "bottom": 605.34375,
+          "height": 290.703125
+        },
+        {
+          "selector": ".dashboard-middle",
+          "top": 617.34375,
+          "bottom": 919.25,
+          "height": 301.90625
+        },
+        {
+          "selector": ".dashboard-bottom",
+          "top": 931.25,
+          "bottom": 1186.375,
+          "height": 255.125
+        }
+      ],
+      "ticks": [
+        {
+          "label": "01-14 12:00",
+          "x": 57.4,
+          "width": 58
+        },
+        {
+          "label": "01-14 18:00",
+          "x": 247.32500000000002,
+          "width": 58
+        },
+        {
+          "label": "01-15 00:00",
+          "x": 437.25,
+          "width": 58
+        },
+        {
+          "label": "01-15 06:00",
+          "x": 627.1750000000001,
+          "width": 58
+        },
+        {
+          "label": "01-15 12:00",
+          "x": 817.1,
+          "width": 58
+        }
+      ],
+      "beyond": [],
+      "ticksSeparated": true
+    },
+    "07-dashboard-1024x768": {
+      "clientWidth": 1009,
+      "scrollWidth": 1009,
+      "documentHeight": 2237,
+      "canvasWidth": 759,
+      "frameWidth": 759,
+      "panels": [
+        {
+          "selector": ".dashboard-kpis",
+          "top": 192.1875,
+          "bottom": 425.09375,
+          "height": 232.90625
+        },
+        {
+          "selector": ".investigation-grid",
+          "top": 437.09375,
+          "bottom": 1033.265625,
+          "height": 596.171875
+        },
+        {
+          "selector": ".dashboard-middle",
+          "top": 1045.265625,
+          "bottom": 1679.109375,
+          "height": 633.84375
+        },
+        {
+          "selector": ".dashboard-bottom",
+          "top": 1691.109375,
+          "bottom": 2159.328125,
+          "height": 468.21875
+        }
+      ],
+      "ticks": [
+        {
+          "label": "01-14 12:00",
+          "x": 57.4,
+          "width": 58
+        },
+        {
+          "label": "01-14 18:00",
+          "x": 215.95000000000002,
+          "width": 58
+        },
+        {
+          "label": "01-15 00:00",
+          "x": 374.5,
+          "width": 58
+        },
+        {
+          "label": "01-15 06:00",
+          "x": 533.0500000000001,
+          "width": 58
+        },
+        {
+          "label": "01-15 12:00",
+          "x": 691.6,
+          "width": 58
+        }
+      ],
+      "beyond": [],
+      "ticksSeparated": true
+    },
+    "04-dashboard-mobile-390x844": {
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "documentHeight": 2983,
+      "canvasWidth": 325,
+      "frameWidth": 325,
+      "panels": [
+        {
+          "selector": ".dashboard-kpis",
+          "top": 377.875,
+          "bottom": 835.5,
+          "height": 457.625
+        },
+        {
+          "selector": ".investigation-grid",
+          "top": 847.5,
+          "bottom": 1645.109375,
+          "height": 797.609375
+        },
+        {
+          "selector": ".dashboard-middle",
+          "top": 1657.109375,
+          "bottom": 2379.484375,
+          "height": 722.375
+        },
+        {
+          "selector": ".dashboard-bottom",
+          "top": 2391.484375,
+          "bottom": 2889.546875,
+          "height": 498.0625
+        }
+      ],
+      "ticks": [
+        {
+          "label": "01-14 12:00",
+          "x": 57.4,
+          "width": 58
+        },
+        {
+          "label": "01-15 00:00",
+          "x": 157.49999999999997,
+          "width": 58
+        },
+        {
+          "label": "01-15 12:00",
+          "x": 257.59999999999997,
+          "width": 58
+        }
+      ],
+      "beyond": [],
+      "ticksSeparated": true
+    },
+    "05-mobile-chart-390x844": {
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "documentHeight": 2983,
+      "canvasWidth": 325,
+      "frameWidth": 325,
+      "panels": [
+        {
+          "selector": ".dashboard-kpis",
+          "top": 377.875,
+          "bottom": 835.5,
+          "height": 457.625
+        },
+        {
+          "selector": ".investigation-grid",
+          "top": 847.5,
+          "bottom": 1645.109375,
+          "height": 797.609375
+        },
+        {
+          "selector": ".dashboard-middle",
+          "top": 1657.109375,
+          "bottom": 2379.484375,
+          "height": 722.375
+        },
+        {
+          "selector": ".dashboard-bottom",
+          "top": 2391.484375,
+          "bottom": 2889.546875,
+          "height": 498.0625
+        }
+      ],
+      "ticks": [
+        {
+          "label": "01-14 12:00",
+          "x": 57.4,
+          "width": 58
+        },
+        {
+          "label": "01-15 00:00",
+          "x": 157.49999999999997,
+          "width": 58
+        },
+        {
+          "label": "01-15 12:00",
+          "x": 257.59999999999997,
+          "width": 58
+        }
+      ],
+      "beyond": [],
+      "ticksSeparated": true
+    },
+    "06-mobile-table-390x844": {
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "documentHeight": 2983,
+      "canvasWidth": 325,
+      "frameWidth": 325,
+      "panels": [
+        {
+          "selector": ".dashboard-kpis",
+          "top": 377.875,
+          "bottom": 835.5,
+          "height": 457.625
+        },
+        {
+          "selector": ".investigation-grid",
+          "top": 847.5,
+          "bottom": 1645.109375,
+          "height": 797.609375
+        },
+        {
+          "selector": ".dashboard-middle",
+          "top": 1657.109375,
+          "bottom": 2379.484375,
+          "height": 722.375
+        },
+        {
+          "selector": ".dashboard-bottom",
+          "top": 2391.484375,
+          "bottom": 2889.546875,
+          "height": 498.0625
+        }
+      ],
+      "ticks": [
+        {
+          "label": "01-14 12:00",
+          "x": 57.4,
+          "width": 58
+        },
+        {
+          "label": "01-15 00:00",
+          "x": 157.49999999999997,
+          "width": 58
+        },
+        {
+          "label": "01-15 12:00",
+          "x": 257.59999999999997,
+          "width": 58
+        }
+      ],
+      "beyond": [],
+      "ticksSeparated": true
+    }
+  },
+  "browser_observation": {
+    "requests": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "request_id": "492673ECC3619F9F4629704E927B3A53"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "20732.2"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "20732.3"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "20732.4"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "request_id": "20732.5"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "request_id": "20732.6"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/favicon.ico",
+        "request_id": "20732.12"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "request_id": "27778004654750E7FBF105D571E0888A"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "20732.14"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "20732.15"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "20732.16"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "request_id": "20732.17"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "request_id": "20732.18"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/dashboard?service_id=1",
+        "request_id": "59BC11F438143B060CD870355A428456"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "20732.25"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "20732.26"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "20732.27"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "request_id": "20732.28"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "request_id": "20732.29"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "request_id": "DC08A82F7D481AB967AFBB9D382A259A"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "20732.36"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "20732.37"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "20732.38"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "request_id": "20732.39"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "request_id": "20732.40"
+      },
+      {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "request_id": "20732.46"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "request_id": "C5099D11DB7A57B15AFDC6C29E978BF0"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "20732.48"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "20732.49"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "20732.50"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "request_id": "20732.51"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "request_id": "20732.52"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/2/dashboard",
+        "request_id": "D9BED93F354FE0021985D44D9C01DB13"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "20732.59"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "20732.60"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "20732.61"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "request_id": "20732.62"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "request_id": "20732.63"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "request_id": "2AFE34CC209E2C948C468EF6B421A881"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "20732.70"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "20732.71"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "20732.72"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "request_id": "20732.73"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "request_id": "20732.74"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/incidents/1?revision_id=1",
+        "request_id": "16A6C6B4E8A3F7AC80C2F2BA226AFCB5"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "20732.81"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "20732.82"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "20732.83"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "request_id": "67F7980F1FB92B202BE7678044CC1378"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "request_id": "32432.2"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "request_id": "32432.3"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "request_id": "32432.4"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "request_id": "32432.5"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "request_id": "32432.6"
+      },
+      {
+        "method": "POST",
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "request_id": "32432.12"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "492673ECC3619F9F4629704E927B3A53"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.5"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.2"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.6"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.4"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.3"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.ico",
+        "status": 404,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.12"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "27778004654750E7FBF105D571E0888A"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.14"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.17"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.16"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.18"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.15"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/dashboard?service_id=1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "59BC11F438143B060CD870355A428456"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.28"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.25"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.29"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.27"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.26"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "DC08A82F7D481AB967AFBB9D382A259A"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.39"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.36"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.40"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.38"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.37"
+      },
+      {
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.46"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "C5099D11DB7A57B15AFDC6C29E978BF0"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.51"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.50"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.52"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.48"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.49"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/2/dashboard",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "D9BED93F354FE0021985D44D9C01DB13"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.59"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.62"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.61"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.63"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.60"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "2AFE34CC209E2C948C468EF6B421A881"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.73"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.70"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.74"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.72"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.71"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/incidents/1?revision_id=1",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "16A6C6B4E8A3F7AC80C2F2BA226AFCB5"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.81"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.83"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "20732.82"
+      },
+      {
+        "url": "http://127.0.0.1:8000/d/1/dashboard",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "67F7980F1FB92B202BE7678044CC1378"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/dashboard.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "32432.5"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/css/shell.css",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "32432.2"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/dashboard.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "32432.6"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/js/shell.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "32432.4"
+      },
+      {
+        "url": "http://127.0.0.1:8000/static/vendor/chart.umd.min.js",
+        "status": 200,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "32432.3"
+      },
+      {
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands",
+        "status": 409,
+        "cache_control": "no-store",
+        "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+        "request_id": "32432.12"
+      }
+    ],
+    "javascript_errors": [],
+    "resource_log_errors": [
+      {
+        "kind": "network",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "url": "http://127.0.0.1:8000/favicon.ico"
+      },
+      {
+        "kind": "network",
+        "text": "Failed to load resource: the server responded with a status of 409 (Conflict)",
+        "url": "http://127.0.0.1:8000/api/v1/datasets/1/incidents/1/commands"
+      }
+    ],
+    "loading_failures": [],
+    "dialogs": 0
+  },
+  "protected_after": {
+    "data\\opsintel.sqlite3": null,
+    "requirements.txt": "e46a3b4da3148b0f17a61ffdd841e148b5e95fc12abd34764e441b8abec4d886",
+    "requirements-linux.lock": "659c3bad733ab64a837db22c80f3104c25867aa3358f0f39bf70636b4f0bcab4",
+    "docs\\Blueprint Reference.md": "8fc4258bc9ad64b2b9ab77f3118c0979896c3c121e19a29c55075da042d595ff",
+    "docs\\OpsIntel Operations Dashboard Interface.png": "32ccd19feb73b15276f0a956a0d9a11bde4b2ded2ba85b92059ac69824cd601a",
+    "app\\static\\vendor\\chart.umd.min.js": "3f288f4f26882c26b58931fb586a9b4f30370b5de38d69dc005b0bd05b08e113"
+  },
+  "protected_unchanged": true,
+  "finished_at_utc": "2026-12-21T03:54:33.366346+00:00"
+}

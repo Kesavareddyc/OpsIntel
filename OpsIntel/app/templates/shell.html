@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="opsintel-csrf" content="{{ csrf }}">
+  <title>{{ title }} | OpsIntel</title>
+  <link rel="stylesheet" href="/static/css/shell.css">
+  <script src="/static/vendor/chart.umd.min.js" defer></script>
+  <script src="/static/js/shell.js" defer></script>
+  {% if investigation or operation %}<link rel="stylesheet" href="/static/css/investigation.css">{% endif %}
+  {% if operation %}<link rel="stylesheet" href="/static/css/operational.css"><script src="/static/js/operational.js" defer></script>{% endif %}
+  {% if management %}<link rel="stylesheet" href="/static/css/management.css"><script src="/static/js/management.js" defer></script>{% endif %}
+  {% if page == 'dashboard' and dataset %}
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+  <script src="/static/js/dashboard.js" defer></script>
+  {% endif %}
+</head>
+{% from "icons.html" import icon %}
+<body data-page="{{ page }}" data-dataset="{{ dataset.id if dataset else '' }}" data-active="{{ active if active is not none else '' }}"
+      data-settings-revision="{{ settings_revision }}" data-input-revision="{{ dataset.input_revision if dataset else '' }}"
+      data-run-id="{{ latest.id if latest and latest.status in ('queued','running') else '' }}">
+  <a class="skip-link" href="#workspace">Skip to main content</a>
+  <header class="topbar">
+    <div class="brand-area">
+      <button type="button" class="icon-button menu-toggle" id="nav-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="Toggle navigation">{{ icon('menu') }}</button>
+      <a class="brand" href="/" aria-label="OpsIntel dashboard">{{ icon('brand',31) }}<span>OpsIntel</span></a>
+    </div>
+    <div class="header-workspace">
+      <span class="product-title">Operations Intelligence Platform</span>
+      <div class="header-controls">
+        {% if not fault %}
+        <form id="dataset-form" class="dataset-control">
+          <label for="dataset-select">Active dataset</label>
+          <div class="select-group">
+            <select id="dataset-select" name="dataset_id" aria-label="Active dataset">
+              <option value="" {% if active is none %}selected{% endif %}>No dataset selected</option>
+              {% for opt in dataset_options %}<option value="{{ opt.id }}" {% if opt.id == active %}selected{% endif %}>{{ opt.name }} · {{ 'Demo' if opt.kind == 'demo' else 'Imported' }}</option>{% endfor %}
+            </select>
+            <button type="submit" class="button header-button" id="dataset-apply" disabled>Apply</button>
+            {% if dataset_page < dataset_total %}
+              <button type="button" class="button header-button" id="dataset-more" data-offset="{{ dataset_page }}">More</button>
+            {% endif %}
+          </div>
+        </form>
+        {% if range_options %}
+        <div class="range-control">
+          <label for="range-select">Event range</label>
+          <select id="range-select" aria-label="Event range">
+            {% for opt in range_options %}<option value="{{ loop.index0 }}" data-from="{{ opt.start or '' }}" data-to="{{ opt.end or '' }}" {% if opt.selected %}selected{% endif %}>{{ opt.label }}</option>{% endfor %}
+          </select>
+        </div>
+        {% endif %}
+        {% endif %}
+        <button class="icon-button" id="refresh" type="button" aria-label="Refresh current view" title="Refresh current view">{{ icon('refresh') }}</button>
+        {% if dataset and selected and not fault and not (detail and detail.historical_view) and not (page == "events" and investigation and investigation.revision) and not (operation and operation.read_only) %}
+          <button class="button header-analyze" id="analyze" type="button" {% if latest and latest.status in ('queued','running') %}disabled{% endif %}>{{ icon('play',16) }} <span>Analyze</span></button>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <nav aria-label="Primary navigation">
+        {% for link in navigation %}
+          {% if link.key == "settings" %}<div class="nav-divider"></div>{% endif %}
+          {% if link.href %}
+          <a class="nav-link{% if link.current %} current{% endif %}" href="{{ link.href }}" {% if link.current %}aria-current="page"{% endif %}>{{ icon(link.key) }}<span>{{ link.label }}</span></a>
+          {% else %}
+          <span class="nav-link unavailable" aria-disabled="true" title="Select a dataset in Settings">{{ icon(link.key) }}<span>{{ link.label }}</span></span>
+          {% endif %}
+        {% endfor %}
+      </nav>
+      <div class="sidebar-footer"><span class="local-dot"></span> Local workspace</div>
+    </aside>
+    <main id="workspace" class="workspace" tabindex="-1">
+      <div class="page-heading">
+        <div><h1>{{ title }}</h1>
+          {% if dataset %}<p class="subheading">{{ dataset.name }} <span class="bullet">·</span> {{ 'Synthetic demo — recorded telemetry' if dataset.kind == 'demo' else 'Imported — recorded telemetry' }}</p>
+          {% elif page == "dashboard" %}<p class="subheading">Detect · Investigate · Resolve operational issues faster</p>
+          {% elif page == "settings" %}<p class="subheading">Local dataset and analysis context</p>{% endif %}
+        </div>
+        {% if dataset %}<span class="badge {{ 'neutral' if dataset.kind == 'imported' else 'accent' }}">{{ 'Synthetic demo' if dataset.kind == 'demo' else 'Imported data' }}</span>{% endif %}
+      </div>
+      <div id="shell-status" class="shell-status" role="status" aria-live="polite" hidden></div>
+      <div id="shell-error" class="notice error" role="alert" hidden><span id="shell-error-text"></span> <button type="button" class="button secondary" id="retry-refresh">Refresh view</button></div>
+
+      {% if fault %}
+      <section class="card error-card" aria-labelledby="fault-title">
+        <div class="state-icon danger">{{ icon('incidents',28) }}</div>
+        <h2 id="fault-title">{{ fault.message }}</h2>
+        <p>Error: {{ fault.code }} · Request: <code>{{ request_id }}</code></p>
+        <div class="action-row"><a class="button primary" href="/">Return to Dashboard</a><a class="button secondary" href="/settings">Settings</a></div>
+      </section>
+      {% elif not dataset and page == "dashboard" %}
+      <div class="kpi-grid" aria-label="Unavailable dashboard indicators">
+        {% for label, key, tone in [('Active Incidents','incidents','danger'),('Error Rate','pulse','accent'),('Avg. Response Time','clock','accent'),('CPU Usage','cpu','accent')] %}
+        <section class="card kpi">
+          <div class="state-icon {{ tone }}">{{ icon(key,28) }}</div>
+          <div><h2>{{ label }}</h2><strong class="kpi-value">—</strong><p>Unavailable · no dataset</p></div>
+        </section>
+        {% endfor %}
+      </div>
+      <section class="card empty-card" aria-labelledby="empty-title">
+        <div class="state-icon accent">{{ icon('database',30) }}</div>
+        <h2 id="empty-title">No dataset selected</h2>
+        <p>Select an existing dataset or create a fresh demo or imported dataset in Settings to inspect recorded operations evidence. Dashboard values are unavailable until a dataset is selected.</p>
+        <a class="button primary" href="/settings">Open Settings {{ icon('arrow',16) }}</a>
+
+      </section>
+      {% elif page == "dashboard" and dataset %}
+        {% include "dashboard.html" %}
+      {% else %}
+        {% if management %}{% include "management.html" %}{% endif %}
+        {% if dataset %}
+          {% if not selected %}
+          <section class="notice warning" aria-label="Viewing inactive dataset">
+            <strong>Viewing {{ dataset.name }} — not the active dataset.</strong>
+            <span>Active: {{ active_name or ('Dataset ' ~ active if active else 'None') }}. Select this dataset to enable analysis and supported writes.</span>{% if active %}<a class="text-link" href="/d/{{ active }}/dashboard">View active dashboard</a>{% endif %}
+          </section>
+          {% endif %}
+          {% if investigation %}{% include "investigation.html" %}{% endif %}
+          {% if operation %}{% include "operational.html" %}{% endif %}
+          <section class="card context-card" aria-labelledby="context-title">
+            <div class="card-heading">
+              <h2 id="context-title">{{ icon('database') }} Dataset context</h2>
+              <span class="badge {{ 'success' if selected else 'warning' }}">{{ 'Active selection' if selected else 'Read-only view' }}</span>
+            </div>
+            <div class="context-grid">
+              <div><span class="field-label">Registered services</span><strong>{{ dataset.service_count }}</strong></div>
+              <div><span class="field-label">Recorded events</span><strong>{{ dataset.event_count }}</strong></div>
+              <div><span class="field-label">Input revision</span><strong>{{ dataset.input_revision }}</strong></div>
+              <div><span class="field-label">Analysis coverage</span>{% if coverage %}<ul class="coverage-list">{% for label,count in coverage.items() %}<li><span class="badge {{ 'success' if label == 'Current' else 'warning' if label in ('Needs review','New input / needs analysis') else 'neutral' }}">{{ label }} · {{ count }}</span></li>{% endfor %}</ul>{% else %}<strong class="context-value">No registered services</strong>{% endif %}</div>
+            </div>
+            <div class="time-context">
+              <div><span class="field-label">Latest recorded event (UTC)</span><time>{{ utc(dataset.event_to) or 'No recorded events' }}</time></div>
+              <div><span class="field-label">Read snapshot (UTC)</span><time>{{ utc(metadata.record_as_of) }}</time></div>
+            </div>
+            {% if chosen_range %}
+            <div class="time-context range-context">
+              <div><span class="field-label">Event range (UTC)</span>{% if chosen_range.start %}<time>{{ chosen_range.start }}</time><span class="range-to">to (exclusive)</span><time>{{ chosen_range.end }}</time>{% else %}<strong class="context-value">All retained events</strong>{% endif %}</div>
+              <div><span class="field-label">Raw events in range{% if range_count is not none %} (event time){% endif %}</span><strong>{{ range_count if range_count is not none else 'Unavailable' }}</strong></div>
+            </div>
+            {% endif %}
+          </section>
+          <section class="card analysis-card" aria-labelledby="analysis-heading">
+            <div class="card-heading"><h2 id="analysis-heading">{{ icon('pulse') }} Analysis context</h2>
+              {% if latest %}<span id="run-state" class="badge {{ 'success' if latest.status=='succeeded' else 'danger' if latest.status=='failed' else 'warning' }}">{{ latest.status|capitalize }}</span>{% else %}<span id="run-state" class="badge neutral">Not run</span>{% endif %}
+            </div>
+            {% if latest %}<p id="run-description">Run #{{ latest.id }} · Input revision {{ latest.input_revision }} · {{ 'All services' if latest.service_id is none else 'Service #' ~ latest.service_id }}</p>
+              {% if latest.status == "failed" and latest.error_summary %}<p class="muted">{{ latest.error_summary.code }} — analysis did not publish a successful result.</p>{% endif %}
+              <p class="muted">Requested (UTC): {{ utc(latest.requested_at) }}</p>
+            {% else %}<p id="run-description">No analysis run has been admitted for this dataset.</p>{% endif %}
+            <p class="muted">Analyze runs against the full dataset, not the selected event range. Refresh is read-only.</p>
+          </section>
+          {% if first_incident %}
+          <section class="card detail-context">
+            <h2>Recorded investigation</h2>
+            <p>{{ first_incident.revision.title }}</p>
+            <a class="text-link" href="/d/{{ dataset.id }}/incidents/{{ first_incident.incident.id }}">Open incident #{{ first_incident.incident.id }} {{ icon('arrow',16) }}</a>
+          </section>
+          {% endif %}
+          {% if detail and not investigation %}
+          <section class="card detail-context">
+            <h2>{{ detail.viewed_revision.title }}</h2>
+            <p>Incident #{{ detail.incident.id }} · Revision {{ detail.viewed_revision.revision_no }} · <span class="badge {{ 'danger' if detail.viewed_revision.severity == 'critical' else 'neutral' }}">{{ detail.viewed_revision.severity|capitalize }}</span></p>
+            <p>Current workflow: {{ detail.incident.status|replace('_',' ')|capitalize }}{% if detail.historical_view %} · Viewing historical revision (read-only){% endif %}</p>
+            <div class="action-row"><a class="text-link" href="/d/{{ dataset.id }}/incidents">Back to Incidents</a>{% if detail.historical_view %}<a class="text-link" href="/d/{{ dataset.id }}/incidents/{{ detail.incident.id }}">View current revision</a>{% endif %}</div>
+          </section>
+          {% endif %}
+        {% endif %}
+      {% endif %}
+    </main>
+  </div>
+</body>
+</html>

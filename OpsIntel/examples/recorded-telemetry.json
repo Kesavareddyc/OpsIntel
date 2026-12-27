@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "dataset_id": "1",
+  "source_key": "local-import",
+  "batch_key": "example-json-001",
+  "records": [
+    {"service_key":"order-service","external_event_key":"cpu-001","kind":"metric","event_at":"2026-01-15T12:00:00Z","data":{"metric_key":"cpu_usage","representation":"gauge","scalar_value":95}},
+    {"service_key":"order-service","external_event_key":"log-001","kind":"log","event_at":"2026-01-15T12:00:01Z","data":{"level":"error","message":"Connection acquisition timed out","error_code":"POOL_TIMEOUT"}},
+    {"service_key":"order-service","external_event_key":"deploy-001","kind":"deployment","event_at":"2026-01-15T11:59:00Z","data":{"version":"v2.8.0","deployment_status":"succeeded"}},
+    {"service_key":"order-service","external_event_key":"change-001","kind":"operational","event_at":"2026-01-15T11:59:30Z","data":{"event_type":"config_change","summary":"Configuration updated"}}
+  ]
+}

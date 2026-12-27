@@ -1,0 +1,148 @@
+{% from "icons.html" import icon %}
+{% set d = dashboard %}
+{% set f = d.focus %}
+{% macro severity(value) -%}{{ 'danger' if value == 'critical' else 'high' if value == 'high' else 'warning' if value == 'medium' else 'neutral' }}{%- endmacro %}
+{% if not selected %}
+<section class="notice warning" aria-label="Viewing inactive dataset">
+  <strong>Viewing {{ dataset.name }} — not the active dataset.</strong>
+  <span>Read-only view. Active: {{ active_name or ('Dataset ' ~ active if active else 'None') }}.</span>
+  {% if active %}<a class="text-link" href="/d/{{ active }}/dashboard">View active dashboard</a>{% endif %}
+</section>
+{% endif %}
+<div class="dashboard-scope">
+  <form class="service-filter" action="{{ d.scope_url }}" method="get">
+    <label for="dashboard-service">Service</label>
+    <select id="dashboard-service" name="service_id">
+      <option value="" {% if d.service_id is none %}selected{% endif %}>All services</option>
+      {% for service in d.service_options %}<option value="{{ service.service_id }}" {% if service.service_id == d.service_id %}selected{% endif %}>{{ service.display_name }}</option>{% endfor %}
+    </select>
+    {% if d.from %}<input type="hidden" name="from" value="{{ d.from }}"><input type="hidden" name="to" value="{{ d.to }}">{% endif %}
+    <button type="submit" class="button secondary">Apply</button>
+  </form>
+  <div class="scope-status">
+    <span class="badge {{ 'success' if selected else 'warning' }}">{{ 'Active selection' if selected else 'Read-only view' }}</span>
+    {% if latest %}<span id="run-state" class="badge {{ 'success' if latest.status=='succeeded' else 'danger' if latest.status=='failed' else 'warning' }}">{{ latest.status|capitalize }}</span>{% else %}<span id="run-state" class="badge neutral">Not run</span>{% endif %}
+    {% for label,count in coverage.items() %}<span class="badge {{ 'success' if label == 'Current' else 'warning' if label in ('Needs review','New input / needs analysis') else 'neutral' }}">{{ label }} · {{ count }}</span>{% else %}<span class="badge neutral">No services</span>{% endfor %}
+  </div>
+</div>
+<div class="kpi-grid dashboard-kpis" aria-label="Operations indicators">
+  {% for item in d.cards %}
+  <section class="card kpi">
+    <div class="state-icon {{ item.tone }}">{{ icon(item.icon,28) }}</div>
+    <div class="kpi-body">
+      <h2>{{ item.label }}</h2>
+      <strong class="kpi-value" data-value="{{ item.raw_value if item.raw_value is not none else '' }}">{{ item.value }}{% if item.unit %}<span class="kpi-unit"> {{ item.unit }}</span>{% endif %}</strong>
+      {% if item.delta is not none %}<p class="delta {{ 'delta-up' if item.direction > 0 else 'delta-down' if item.direction < 0 else 'delta-flat' }}" title="{{ item.basis }}">{{ '▲' if item.direction > 0 else '▼' if item.direction < 0 else '•' }} {{ item.delta }} <span>{{ item.basis }}</span></p>
+      {% else %}<p title="{{ item.reason }}">{{ 'Unavailable' if item.raw_value is none else 'Comparison unavailable' }}{% if item.reason %} · {{ item.reason }}{% endif %}</p>{% endif %}
+      {% if item.partial %}<p class="partial">Partial coverage</p>{% endif %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+{% if f %}
+<div class="investigation-grid">
+  <section class="card focal-panel {{ severity(f.revision.severity) }}" id="focal-incident" data-incident="{{ f.incident.id }}" data-revision="{{ f.revision.id }}">
+    <div class="focal-heading">
+      <div class="focal-icon">{{ icon('incidents',30) }}</div>
+      <div class="focal-title"><h2><a href="{{ f.detail }}">Incident #{{ f.incident.id }} — {{ f.revision.title }}</a></h2>
+        <p>{{ f.service.display_name }} · {{ words(f.incident.status) }} · Revision {{ f.revision.revision_no }}</p></div>
+      <span class="badge {{ severity(f.revision.severity) }}">{{ f.revision.severity|capitalize }}</span>
+    </div>
+    <div class="focal-meta">
+      <span>Evidence start: <time datetime="{{ utc(f.revision.started_at) }}" title="{{ utc(f.revision.started_at) }}">{{ utc(f.revision.started_at)[:16]|replace('T',' ') }} UTC</time></span>
+      <span>Detected: <time datetime="{{ utc(f.revision.first_detected_at) }}" title="{{ utc(f.revision.first_detected_at) }}">{{ utc(f.revision.first_detected_at)[:16]|replace('T',' ') }} UTC</time></span>
+      <details class="exact-times"><summary>Exact times</summary><p>Evidence start: {{ utc(f.revision.started_at) }}<br>Detected: {{ utc(f.revision.first_detected_at) }}</p></details>
+    </div>
+    <p class="focal-summary">{{ f.revision.summary|truncate(260, true, "…") }}{% if f.revision.summary|length > 260 %} <a class="text-link" href="{{ f.detail }}">Full summary</a>{% endif %}</p>
+    {% if f.revision.qualification_state != 'qualified' or f.freshness.status != 'current' %}
+    <div class="review-label"><strong>{{ words(f.revision.qualification_state) if f.revision.qualification_state != 'qualified' else words(f.freshness.status) }}</strong> — last recorded severity and evidence; review before acting.</div>
+    {% endif %}
+    <div class="focal-subgrid">
+      <section class="investigation-card">
+        <h3>{{ icon('pulse',19) }} Intelligence Analysis</h3>
+        {% if f.hypothesis and f.revision.investigation_state == 'supported' %}
+        <p class="hypothesis">{{ f.hypothesis.summary }}</p>
+        <span class="badge accent">{{ f.hypothesis.evidence_strength|capitalize }} evidence</span>
+        <details class="hypothesis-details"><summary>Reasoning and limitations</summary><p>{{ f.hypothesis.explanation }}</p><p class="muted">{{ f.hypothesis.limitations }}</p></details>
+        {% else %}
+        <p class="hypothesis">Insufficient evidence to identify a likely cause.</p>
+        {% if f.revision.limitations %}<p>{{ f.revision.limitations }}</p>{% endif %}
+        {% endif %}
+        <a class="text-link" href="{{ f.detail }}">Review investigation {{ icon('arrow',15) }}</a>
+      </section>
+      <section class="investigation-card">
+        <h3>{{ icon('logs',18) }} Key Evidence</h3>
+        {% if f.evidence %}
+        <ul class="key-evidence">{% for e in f.evidence %}<li><a href="{{ e.href }}">{{ e.description }}</a><details><summary>{{ e.relationship }}</summary><span>{{ e.text }}</span></details></li>{% endfor %}</ul>
+        <a class="text-link" href="{{ f.detail }}">Review all {{ f.evidence_total }} evidence items {{ icon('arrow',15) }}</a>
+        {% else %}<p class="muted">No linked evidence available.</p>{% endif %}
+      </section>
+    </div>
+  </section>
+  <section class="card recommendations" aria-labelledby="rec-title">
+    <h2 id="rec-title">{{ icon('services') }} Recommended Actions</h2>
+    {% if f.recommendations %}
+    <ol class="action-list">{% for rec in f.recommendations %}<li><span class="action-number">{{ rec.priority }}</span><details class="action-detail"><summary>{{ rec.title }}</summary><p>{{ rec.advice }}</p><h3>Rationale</h3><p>{{ rec.rationale }}</p></details></li>{% endfor %}</ol>
+    {% else %}<p class="muted">No supported recommendations for this revision.</p>{% endif %}
+    <p class="advisory">Advisory only. No action is executed on services.</p>
+    <div class="focal-actions">
+      {% if f.can_start and selected %}<button type="button" id="dashboard-start" class="button start-button" data-incident="{{ f.incident.id }}" data-version="{{ f.incident.lifecycle_version }}" data-revision="{{ f.revision.id }}">{{ icon('play',16) }} Mark as In Progress</button>{% elif f.incident.status == 'in_progress' %}<span class="badge accent">In progress</span>{% endif %}
+      <a class="button secondary" href="{{ f.detail }}">View Details {{ icon('arrow',16) }}</a>
+    </div>
+    {% if f.recommendation_total > 3 %}<a class="text-link" href="{{ f.detail }}">View all {{ f.recommendation_total }} actions</a>{% endif %}
+  </section>
+</div>
+{% else %}
+<section class="card dashboard-empty"><div class="state-icon accent">{{ icon('incidents',26) }}</div><div><h2>No recorded active incidents</h2>
+  <p>{% if 'Not analyzed' in coverage %}Analysis is not yet available for every service in scope.{% elif not coverage %}Register services and import telemetry to begin.{% elif 'New input / needs analysis' in coverage or 'Needs review' in coverage %}Review coverage; additional analysis may be needed.{% else %}No active investigation in the current record snapshot. This does not establish that all services are healthy.{% endif %}</p></div><a class="button secondary" href="{{ d.incidents }}">View Incidents {{ icon('arrow',16) }}</a></section>
+{% endif %}
+<div class="dashboard-middle">
+  <section class="card metric-panel" aria-labelledby="key-metrics">
+    <div class="panel-heading"><h2 id="key-metrics">{{ icon('metrics') }} Key Metrics{% if d.chart_service %} <span>({{ d.chart_service }})</span>{% endif %}</h2><a class="text-link" href="{{ d.metrics }}">View metrics {{ icon('arrow',15) }}</a></div>
+    {% if d.chart.series %}
+    <div class="chart-frame"><canvas id="dashboard-chart" data-chart='{{ d.chart|tojson }}' role="img" aria-label="Recorded CPU and error rate in percent and response time in milliseconds over UTC event time. Actual observations; gaps represent missing or noncontiguous data."></canvas></div>
+    <p id="chart-note" class="muted chart-note">Actual observations · UTC · % (left), ms (right) · points with larger markers: persisted signals{% if d.changes %} · dashed lines: recorded changes, not causality{% endif %}</p>
+    {% if d.changes %}<div class="chart-changes">{% for change in d.changes[:3] %}<a href="{{ change.href }}" title="{{ change.at }}">{{ change.text }} · {{ change.at[11:19] }} UTC</a>{% endfor %}{% if d.change_total > 3 %}<span class="muted">{{ d.change_total }} changes in window; see Metrics / Events for more.</span>{% endif %}</div>{% endif %}
+    <details class="chart-access"><summary>Recorded chart data (first 5 points per stream)</summary>
+      <div class="table-scroll" tabindex="0" aria-label="Chart observation preview"><table class="incident-table"><thead><tr><th scope="col">Stream</th><th scope="col">Event (UTC)</th><th scope="col">Value</th><th scope="col">Signal IDs</th></tr></thead><tbody>
+      {% for s in d.chart_preview %}{% for point in s.points %}<tr><td>{{ s.label }} ({{ s.total }} points)</td><td>{{ point.at }}</td><td>{{ point.y if point.y is not none else 'Unavailable' }} {{ s.unit if point.y is not none else '' }}</td><td>{{ point.signals|join(', ') or 'None' }}</td></tr>{% endfor %}{% endfor %}
+      </tbody></table></div><a class="text-link" href="{{ d.metrics }}">Open Metrics for the selected stream scope</a></details>
+    {% elif not d.chart_service %}
+    <div class="chart-empty">Select a service to chart its recorded metric streams. No focal incident is selected.</div>
+    {% else %}<div class="chart-empty">No metric points available for the selected service and event range.</div>{% endif %}
+    {% if d.chart_service and d.missing %}<p class="muted chart-note">{{ d.missing|join(' · ') }}</p>{% endif %}
+  </section>
+  <section class="card timeline-panel">
+    <div class="panel-heading"><h2>{{ icon('events') }} Correlated Events</h2>{% if f %}<a class="text-link" href="{{ f.events }}">View all {{ f.timeline_total }} {{ icon('arrow',15) }}</a>{% endif %}</div>
+    {% if f and f.timeline %}<ol class="timeline">{% for item in f.timeline %}<li><time title="{{ item.time }}">{{ item.time[11:19] }} <span>{{ item.time[:10] }}</span></time><span class="timeline-dot"></span><div><a href="{{ item.href }}"><span class="event-icon">{{ icon('metrics' if item.kind == 'metric' else 'deployments' if item.kind == 'deployment' else 'logs' if item.kind == 'log' else 'events',18) }}</span><strong>{{ item.text }}</strong></a><p>{{ item.why }}</p></div></li>{% endfor %}</ol><p class="chart-note muted">UTC · first {{ f.timeline|length }} of {{ f.timeline_total }} in focal revision order; includes evidence outside chart range.</p>
+    {% else %}<div class="chart-empty">No correlated events for a focal investigation.</div>{% endif %}
+  </section>
+</div>
+<div class="dashboard-bottom">
+  <section class="card active-panel">
+    <div class="panel-heading"><h2>{{ icon('incidents') }} Active Incidents ({{ d.count }})</h2><a class="text-link" href="{{ d.incidents }}">View All {{ icon('arrow',15) }}</a></div>
+    {% if d.needs_review or d.withdrawn %}<p class="muted">{{ d.needs_review }} not current · {{ d.withdrawn }} no longer qualify (still active workflow)</p>{% endif %}
+    {% if d.active %}<div class="table-scroll" tabindex="0" aria-label="Active incidents table, scroll horizontally if needed"><table class="incident-table"><thead><tr><th scope="col">ID</th><th scope="col">Title</th><th scope="col">Service</th><th scope="col">Severity</th><th scope="col">Evidence start (UTC)</th><th scope="col">Status</th></tr></thead><tbody>
+    {% for item in d.active %}{% set row=item.row %}<tr data-incident="{{ row.incident.id }}" data-revision="{{ row.revision.id }}"><td><a href="{{ item.href }}">#{{ row.incident.id }}</a></td><td><a href="{{ item.href }}">{{ row.revision.title }}</a>{% if row.revision.qualification_state != 'qualified' %}<span class="row-note">No longer qualifies</span>{% elif row.freshness.status != 'current' %}<span class="row-note">{{ words(row.freshness.status) }}</span>{% endif %}</td><td>{{ row.service.display_name }}</td><td><span class="badge {{ severity(row.revision.severity) }}">{{ row.revision.severity|capitalize }}</span></td><td><time>{{ utc(row.revision.started_at) }}</time></td><td><span class="badge {{ 'warning' if row.incident.status == 'open' else 'accent' }}">{{ words(row.incident.status) }}</span></td></tr>{% endfor %}
+    </tbody></table></div>{% if d.count > 5 %}<p class="chart-note muted">Showing 5 of {{ d.count }} active incidents, in priority order.</p>{% endif %}
+    {% else %}<p class="muted">No recorded active incidents in scope.</p>{% endif %}
+  </section>
+  <section class="card health-panel">
+    <div class="panel-heading"><h2>{{ icon('services') }} Service Health</h2><a class="text-link" href="{{ d.services }}">View Services {{ icon('arrow',15) }}</a></div>
+    {% if d.health %}<ul class="health-list">{% for item in d.health %}<li><div><a href="/d/{{ dataset.id }}/services?service_id={{ item.service_id }}">{{ item.display_name }}</a><span class="row-note">{{ words(item.freshness) }}</span></div><div><span class="badge {{ 'success' if item.recorded.status == 'healthy' else 'danger' if item.recorded.status == 'unhealthy' else 'warning' if item.recorded.status == 'degraded' else 'neutral' }}" title="{{ words(item.recorded.reason) }}">{{ item.recorded.status|capitalize }}</span>{% if item.recorded.status == 'unknown' %}<span class="row-note">{{ words(item.recorded.reason) }}</span>{% endif %}</div></li>{% endfor %}</ul>{% else %}<p class="muted">No registered services in scope.</p>{% endif %}
+    {% if d.health_total > 10 %}<p class="muted">Showing 10 of {{ d.health_total }} services.</p>{% endif %}
+    <p class="chart-note muted">Recorded health at dataset event anchor; not a live service check.</p>
+  </section>
+</div>
+<details class="card dashboard-context">
+  <summary>Dataset &amp; analysis context · Input revision {{ dataset.input_revision }} · Recorded anchor {{ d.event_as_of }} · Read snapshot {{ d.record_as_of }}</summary>
+  <div class="context-grid">
+    <div><span class="field-label">Scope</span><strong class="context-value">{{ d.service_name }}</strong></div>
+    <div><span class="field-label">Latest recorded event (UTC)</span><time>{{ d.event_as_of }}</time></div>
+    <div><span class="field-label">Read snapshot (UTC)</span><time>{{ d.record_as_of }}</time></div>
+    <div><span class="field-label">Event range (UTC)</span><time>{{ d.from or 'Unavailable' }}</time>{% if d.to %}<span class="range-to">to (exclusive)</span><time>{{ d.to }}</time>{% endif %}</div>
+  </div>
+  <p id="run-description">{% if latest %}Run #{{ latest.id }} · Input revision {{ latest.input_revision }} · {{ 'All services' if latest.service_id is none else 'Service #' ~ latest.service_id }}{% else %}No analysis run has been admitted for this dataset.{% endif %}</p>
+  {% if latest and latest.status == "failed" and latest.error_summary %}<p class="muted">{{ latest.error_summary.code }} — analysis did not publish a successful result.</p>{% endif %}
+  <p class="muted">Analyze runs against the full dataset, not the selected service or event range. Refresh is read-only.</p>
+</details>
